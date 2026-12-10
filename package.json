@@ -1,0 +1,26 @@
+{
+  "name": "paro-french-slang-video-kit",
+  "version": "1.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "scripts": {
+    "dev": "remotion studio src/index.ts --no-open",
+    "check": "tsc --noEmit && node scripts/check.mjs && remotion bundle src/index.ts",
+    "render": "remotion render src/index.ts FrenchSlang out/FrenchSlang-1080x1920-60fps.mp4 --codec h264 --pixel-format yuv420p"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/fonts": "4.0.549",
+    "@remotion/media": "4.0.549",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "typescript": "5.9.3"
+  }
+}

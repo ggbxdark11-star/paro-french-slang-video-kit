@@ -1,0 +1,5317 @@
+[
+  {
+    "chapter": 0,
+    "line": 0,
+    "frame": 0,
+    "text": "«Wesh ! Askip, il a le seum ! C'est une dinguerie !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Wesh !",
+        "startMs": 80,
+        "endMs": 800
+      },
+      {
+        "text": "Askip,",
+        "startMs": 880,
+        "endMs": 1227
+      },
+      {
+        "text": "il",
+        "startMs": 1253,
+        "endMs": 1280
+      },
+      {
+        "text": "a",
+        "startMs": 1360,
+        "endMs": 1400
+      },
+      {
+        "text": "le",
+        "startMs": 1440,
+        "endMs": 1600
+      },
+      {
+        "text": "seum !",
+        "startMs": 1680,
+        "endMs": 2360
+      },
+      {
+        "text": "C'est",
+        "startMs": 2400,
+        "endMs": 2480
+      },
+      {
+        "text": "une",
+        "startMs": 2600,
+        "endMs": 2720
+      },
+      {
+        "text": "dinguerie !",
+        "startMs": 2840,
+        "endMs": 3828
+      }
+    ],
+    "frames": 232
+  },
+  {
+    "chapter": 0,
+    "line": 1,
+    "frame": 232,
+    "text": "دا فرانسوي ده، که بله ژبه؟",
+    "hold": 0,
+    "words": [
+      {
+        "text": "دا",
+        "startMs": 14,
+        "endMs": 94
+      },
+      {
+        "text": "فرانسوي",
+        "startMs": 134,
+        "endMs": 574
+      },
+      {
+        "text": "ده،",
+        "startMs": 654,
+        "endMs": 1044
+      },
+      {
+        "text": "که",
+        "startMs": 1084,
+        "endMs": 1164
+      },
+      {
+        "text": "بله",
+        "startMs": 1204,
+        "endMs": 1444
+      },
+      {
+        "text": "ژبه؟",
+        "startMs": 1484,
+        "endMs": 2045
+      }
+    ],
+    "frames": 124
+  },
+  {
+    "chapter": 0,
+    "line": 2,
+    "frame": 356,
+    "text": "که په دې جمله پوه نه شوې، دا ویډیو ستا لپاره ده!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "که",
+        "startMs": 18,
+        "endMs": 138
+      },
+      {
+        "text": "په",
+        "startMs": 178,
+        "endMs": 258
+      },
+      {
+        "text": "دې",
+        "startMs": 298,
+        "endMs": 378
+      },
+      {
+        "text": "جمله",
+        "startMs": 458,
+        "endMs": 698
+      },
+      {
+        "text": "پوه",
+        "startMs": 738,
+        "endMs": 858
+      },
+      {
+        "text": "نه",
+        "startMs": 938,
+        "endMs": 1018
+      },
+      {
+        "text": "شوې،",
+        "startMs": 1098,
+        "endMs": 1578
+      },
+      {
+        "text": "دا",
+        "startMs": 1658,
+        "endMs": 1738
+      },
+      {
+        "text": "ویډیو",
+        "startMs": 1778,
+        "endMs": 2058
+      },
+      {
+        "text": "ستا",
+        "startMs": 2138,
+        "endMs": 2378
+      },
+      {
+        "text": "لپاره",
+        "startMs": 2458,
+        "endMs": 2778
+      },
+      {
+        "text": "ده!",
+        "startMs": 2858,
+        "endMs": 3190
+      }
+    ],
+    "frames": 198
+  },
+  {
+    "chapter": 1,
+    "line": 0,
+    "frame": 554,
+    "text": "ته فرانسوي زده کوې، خو کله چې دوه فرانسویان یو له بل سره خبرې کوي، ځینې وخت هېڅ نه پرې پوهېږې؟",
+    "hold": 0,
+    "words": [
+      {
+        "text": "ته",
+        "startMs": 0,
+        "endMs": 150
+      },
+      {
+        "text": "فرانسوي",
+        "startMs": 190,
+        "endMs": 630
+      },
+      {
+        "text": "زده",
+        "startMs": 710,
+        "endMs": 950
+      },
+      {
+        "text": "کوې،",
+        "startMs": 990,
+        "endMs": 1631
+      },
+      {
+        "text": "خو",
+        "startMs": 1671,
+        "endMs": 1791
+      },
+      {
+        "text": "کله",
+        "startMs": 1871,
+        "endMs": 2031
+      },
+      {
+        "text": "چې",
+        "startMs": 2111,
+        "endMs": 2271
+      },
+      {
+        "text": "دوه",
+        "startMs": 2351,
+        "endMs": 2511
+      },
+      {
+        "text": "فرانسویان",
+        "startMs": 2591,
+        "endMs": 3151
+      },
+      {
+        "text": "یو",
+        "startMs": 3231,
+        "endMs": 3471
+      },
+      {
+        "text": "له",
+        "startMs": 3551,
+        "endMs": 3631
+      },
+      {
+        "text": "بل",
+        "startMs": 3711,
+        "endMs": 3791
+      },
+      {
+        "text": "سره",
+        "startMs": 3911,
+        "endMs": 4071
+      },
+      {
+        "text": "خبرې",
+        "startMs": 4111,
+        "endMs": 4431
+      },
+      {
+        "text": "کوي،",
+        "startMs": 4471,
+        "endMs": 5112
+      },
+      {
+        "text": "ځینې",
+        "startMs": 5192,
+        "endMs": 5392
+      },
+      {
+        "text": "وخت",
+        "startMs": 5432,
+        "endMs": 5672
+      },
+      {
+        "text": "هېڅ",
+        "startMs": 5832,
+        "endMs": 6072
+      },
+      {
+        "text": "نه",
+        "startMs": 6112,
+        "endMs": 6152
+      },
+      {
+        "text": "پرې",
+        "startMs": 6192,
+        "endMs": 6312
+      },
+      {
+        "text": "پوهېږې؟",
+        "startMs": 6352,
+        "endMs": 7313
+      }
+    ],
+    "frames": 442
+  },
+  {
+    "chapter": 1,
+    "line": 1,
+    "frame": 996,
+    "text": "دا ځکه چې فرانسویان له ملګرو سره داسې کلمې هم کاروي چې اکثره په درسي کتابونو کې نه وي.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "دا",
+        "startMs": 26,
+        "endMs": 186
+      },
+      {
+        "text": "ځکه",
+        "startMs": 266,
+        "endMs": 426
+      },
+      {
+        "text": "چې",
+        "startMs": 506,
+        "endMs": 666
+      },
+      {
+        "text": "فرانسویان",
+        "startMs": 706,
+        "endMs": 1306
+      },
+      {
+        "text": "له",
+        "startMs": 1466,
+        "endMs": 1546
+      },
+      {
+        "text": "ملګرو",
+        "startMs": 1666,
+        "endMs": 2026
+      },
+      {
+        "text": "سره",
+        "startMs": 2106,
+        "endMs": 2266
+      },
+      {
+        "text": "داسې",
+        "startMs": 2346,
+        "endMs": 2666
+      },
+      {
+        "text": "کلمې",
+        "startMs": 2706,
+        "endMs": 3066
+      },
+      {
+        "text": "هم",
+        "startMs": 3186,
+        "endMs": 3306
+      },
+      {
+        "text": "کاروي",
+        "startMs": 3346,
+        "endMs": 3706
+      },
+      {
+        "text": "چې",
+        "startMs": 3990,
+        "endMs": 4150
+      },
+      {
+        "text": "اکثره",
+        "startMs": 4230,
+        "endMs": 4630
+      },
+      {
+        "text": "په",
+        "startMs": 4670,
+        "endMs": 4790
+      },
+      {
+        "text": "درسي",
+        "startMs": 4870,
+        "endMs": 5190
+      },
+      {
+        "text": "کتابونو",
+        "startMs": 5270,
+        "endMs": 5670
+      },
+      {
+        "text": "کې",
+        "startMs": 5710,
+        "endMs": 5830
+      },
+      {
+        "text": "نه",
+        "startMs": 5910,
+        "endMs": 5990
+      },
+      {
+        "text": "وي.",
+        "startMs": 6070,
+        "endMs": 6590
+      }
+    ],
+    "frames": 398
+  },
+  {
+    "chapter": 1,
+    "line": 2,
+    "frame": 1394,
+    "text": "نن به اته داسې کلمې او جملې زده کړو چې په فرانسه کې یې له ځوانانو او په سوشل میډیا کې اورېدلای شې.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "نن",
+        "startMs": 37,
+        "endMs": 197
+      },
+      {
+        "text": "به",
+        "startMs": 277,
+        "endMs": 357
+      },
+      {
+        "text": "اته",
+        "startMs": 517,
+        "endMs": 677
+      },
+      {
+        "text": "داسې",
+        "startMs": 717,
+        "endMs": 997
+      },
+      {
+        "text": "کلمې",
+        "startMs": 1037,
+        "endMs": 1397
+      },
+      {
+        "text": "او",
+        "startMs": 1477,
+        "endMs": 1557
+      },
+      {
+        "text": "جملې",
+        "startMs": 1677,
+        "endMs": 1877
+      },
+      {
+        "text": "زده",
+        "startMs": 1917,
+        "endMs": 2117
+      },
+      {
+        "text": "کړو",
+        "startMs": 2157,
+        "endMs": 2357
+      },
+      {
+        "text": "چې",
+        "startMs": 2579,
+        "endMs": 2739
+      },
+      {
+        "text": "په",
+        "startMs": 2779,
+        "endMs": 2899
+      },
+      {
+        "text": "فرانسه",
+        "startMs": 2939,
+        "endMs": 3299
+      },
+      {
+        "text": "کې",
+        "startMs": 3339,
+        "endMs": 3459
+      },
+      {
+        "text": "یې",
+        "startMs": 3486,
+        "endMs": 3539
+      },
+      {
+        "text": "له",
+        "startMs": 3619,
+        "endMs": 3699
+      },
+      {
+        "text": "ځوانانو",
+        "startMs": 3779,
+        "endMs": 4259
+      },
+      {
+        "text": "او",
+        "startMs": 4339,
+        "endMs": 4499
+      },
+      {
+        "text": "په",
+        "startMs": 4539,
+        "endMs": 4739
+      },
+      {
+        "text": "سوشل",
+        "startMs": 4859,
+        "endMs": 5139
+      },
+      {
+        "text": "میډیا",
+        "startMs": 5179,
+        "endMs": 5459
+      },
+      {
+        "text": "کې",
+        "startMs": 5499,
+        "endMs": 5699
+      },
+      {
+        "text": "اورېدلای",
+        "startMs": 5779,
+        "endMs": 6179
+      },
+      {
+        "text": "شې.",
+        "startMs": 6259,
+        "endMs": 6860
+      }
+    ],
+    "frames": 414
+  },
+  {
+    "chapter": 1,
+    "line": 3,
+    "frame": 1808,
+    "text": "او په آخر کې به هماغه د شروع جمله بیا واورو!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "او",
+        "startMs": 40,
+        "endMs": 120
+      },
+      {
+        "text": "په",
+        "startMs": 160,
+        "endMs": 240
+      },
+      {
+        "text": "آخر",
+        "startMs": 280,
+        "endMs": 520
+      },
+      {
+        "text": "کې",
+        "startMs": 560,
+        "endMs": 680
+      },
+      {
+        "text": "به",
+        "startMs": 760,
+        "endMs": 840
+      },
+      {
+        "text": "هماغه",
+        "startMs": 1077,
+        "endMs": 1610
+      },
+      {
+        "text": "د",
+        "startMs": 1664,
+        "endMs": 1717
+      },
+      {
+        "text": "شروع",
+        "startMs": 1797,
+        "endMs": 2117
+      },
+      {
+        "text": "جمله",
+        "startMs": 2197,
+        "endMs": 2517
+      },
+      {
+        "text": "بیا",
+        "startMs": 2757,
+        "endMs": 2917
+      },
+      {
+        "text": "واورو!",
+        "startMs": 2997,
+        "endMs": 3576
+      }
+    ],
+    "frames": 220
+  },
+  {
+    "chapter": 2,
+    "line": 0,
+    "frame": 2028,
+    "text": "لومړۍ کلمه:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "لومړۍ",
+        "startMs": 10,
+        "endMs": 370
+      },
+      {
+        "text": "کلمه:",
+        "startMs": 410,
+        "endMs": 1010
+      }
+    ],
+    "frames": 70
+  },
+  {
+    "chapter": 2,
+    "line": 1,
+    "frame": 2098,
+    "text": "«Wesh !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Wesh !",
+        "startMs": 46,
+        "endMs": 646
+      }
+    ],
+    "frames": 48
+  },
+  {
+    "chapter": 2,
+    "line": 2,
+    "frame": 2146,
+    "text": "کېدای شي دا کلمه دې مخکې هم اورېدلې وي.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "کېدای",
+        "startMs": 47,
+        "endMs": 367
+      },
+      {
+        "text": "شي",
+        "startMs": 447,
+        "endMs": 527
+      },
+      {
+        "text": "دا",
+        "startMs": 607,
+        "endMs": 687
+      },
+      {
+        "text": "کلمه",
+        "startMs": 727,
+        "endMs": 1167
+      },
+      {
+        "text": "دې",
+        "startMs": 1327,
+        "endMs": 1447
+      },
+      {
+        "text": "مخکې",
+        "startMs": 1487,
+        "endMs": 1807
+      },
+      {
+        "text": "هم",
+        "startMs": 1927,
+        "endMs": 2047
+      },
+      {
+        "text": "اورېدلې",
+        "startMs": 2127,
+        "endMs": 2527
+      },
+      {
+        "text": "وي.",
+        "startMs": 2607,
+        "endMs": 3128
+      }
+    ],
+    "frames": 190
+  },
+  {
+    "chapter": 2,
+    "line": 3,
+    "frame": 2336,
+    "text": "ځوانان یې کله د سلام، او کله د چا د پام راګرځولو لپاره کاروي.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "ځوانان",
+        "startMs": 42,
+        "endMs": 442
+      },
+      {
+        "text": "یې",
+        "startMs": 482,
+        "endMs": 602
+      },
+      {
+        "text": "کله",
+        "startMs": 682,
+        "endMs": 842
+      },
+      {
+        "text": "د",
+        "startMs": 922,
+        "endMs": 1002
+      },
+      {
+        "text": "سلام،",
+        "startMs": 1082,
+        "endMs": 1722
+      },
+      {
+        "text": "او",
+        "startMs": 1842,
+        "endMs": 1962
+      },
+      {
+        "text": "کله",
+        "startMs": 2042,
+        "endMs": 2282
+      },
+      {
+        "text": "د",
+        "startMs": 2322,
+        "endMs": 2362
+      },
+      {
+        "text": "چا",
+        "startMs": 2522,
+        "endMs": 2762
+      },
+      {
+        "text": "د",
+        "startMs": 2842,
+        "endMs": 2922
+      },
+      {
+        "text": "پام",
+        "startMs": 3002,
+        "endMs": 3242
+      },
+      {
+        "text": "راګرځولو",
+        "startMs": 3322,
+        "endMs": 3922
+      },
+      {
+        "text": "لپاره",
+        "startMs": 3962,
+        "endMs": 4282
+      },
+      {
+        "text": "کاروي.",
+        "startMs": 4362,
+        "endMs": 5122
+      }
+    ],
+    "frames": 310
+  },
+  {
+    "chapter": 2,
+    "line": 4,
+    "frame": 2646,
+    "text": "مثلاً، یو ملګری دې ویني او وایي:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "مثلاً،",
+        "startMs": 36,
+        "endMs": 676
+      },
+      {
+        "text": "یو",
+        "startMs": 716,
+        "endMs": 836
+      },
+      {
+        "text": "ملګری",
+        "startMs": 916,
+        "endMs": 1236
+      },
+      {
+        "text": "دې",
+        "startMs": 1316,
+        "endMs": 1476
+      },
+      {
+        "text": "ویني",
+        "startMs": 1516,
+        "endMs": 1796
+      },
+      {
+        "text": "او",
+        "startMs": 1876,
+        "endMs": 2036
+      },
+      {
+        "text": "وایي:",
+        "startMs": 2076,
+        "endMs": 2556
+      }
+    ],
+    "frames": 162
+  },
+  {
+    "chapter": 2,
+    "line": 5,
+    "frame": 2808,
+    "text": "«Wesh, ça va ?»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Wesh,",
+        "startMs": 57,
+        "endMs": 497
+      },
+      {
+        "text": "ça",
+        "startMs": 577,
+        "endMs": 657
+      },
+      {
+        "text": "va ?",
+        "startMs": 737,
+        "endMs": 1057
+      }
+    ],
+    "frames": 76
+  },
+  {
+    "chapter": 2,
+    "line": 6,
+    "frame": 2884,
+    "text": "یعنې: څه حال دی؟ ښه یې؟",
+    "hold": 0,
+    "words": [
+      {
+        "text": "یعنې:",
+        "startMs": 71,
+        "endMs": 511
+      },
+      {
+        "text": "څه",
+        "startMs": 631,
+        "endMs": 751
+      },
+      {
+        "text": "حال",
+        "startMs": 791,
+        "endMs": 1031
+      },
+      {
+        "text": "دی؟",
+        "startMs": 1071,
+        "endMs": 1503
+      },
+      {
+        "text": "ښه",
+        "startMs": 1543,
+        "endMs": 1663
+      },
+      {
+        "text": "یې؟",
+        "startMs": 1703,
+        "endMs": 1903
+      }
+    ],
+    "frames": 132
+  },
+  {
+    "chapter": 2,
+    "line": 7,
+    "frame": 3016,
+    "text": "ته ځواب ورکولای شې:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "ته",
+        "startMs": 64,
+        "endMs": 224
+      },
+      {
+        "text": "ځواب",
+        "startMs": 264,
+        "endMs": 464
+      },
+      {
+        "text": "ورکولای",
+        "startMs": 544,
+        "endMs": 944
+      },
+      {
+        "text": "شې:",
+        "startMs": 984,
+        "endMs": 1184
+      }
+    ],
+    "frames": 94
+  },
+  {
+    "chapter": 2,
+    "line": 8,
+    "frame": 3110,
+    "text": "«Ouais, ça va, et toi ?»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Ouais,",
+        "startMs": 58,
+        "endMs": 378
+      },
+      {
+        "text": "ça",
+        "startMs": 458,
+        "endMs": 538
+      },
+      {
+        "text": "va,",
+        "startMs": 618,
+        "endMs": 1010
+      },
+      {
+        "text": "et",
+        "startMs": 1050,
+        "endMs": 1090
+      },
+      {
+        "text": "toi ?",
+        "startMs": 1170,
+        "endMs": 1544
+      }
+    ],
+    "frames": 102
+  },
+  {
+    "chapter": 2,
+    "line": 9,
+    "frame": 3212,
+    "text": "یعنې: هو، ښه یم، ته څنګه یې؟",
+    "hold": 0,
+    "words": [
+      {
+        "text": "یعنې:",
+        "startMs": 71,
+        "endMs": 675
+      },
+      {
+        "text": "هو،",
+        "startMs": 755,
+        "endMs": 1075
+      },
+      {
+        "text": "ښه",
+        "startMs": 1155,
+        "endMs": 1315
+      },
+      {
+        "text": "یم،",
+        "startMs": 1355,
+        "endMs": 1705
+      },
+      {
+        "text": "ته",
+        "startMs": 1785,
+        "endMs": 1865
+      },
+      {
+        "text": "څنګه",
+        "startMs": 1945,
+        "endMs": 2185
+      },
+      {
+        "text": "یې؟",
+        "startMs": 2225,
+        "endMs": 2564
+      }
+    ],
+    "frames": 156
+  },
+  {
+    "chapter": 2,
+    "line": 10,
+    "frame": 3368,
+    "text": "خو پام کوه! دا له ملګرو سره ډېره غیررسمي کلمه ده. له ډاکټر یا په رسمي ځای کې «Bonjour» غوره ده.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "خو",
+        "startMs": 44,
+        "endMs": 204
+      },
+      {
+        "text": "پام",
+        "startMs": 284,
+        "endMs": 524
+      },
+      {
+        "text": "کوه!",
+        "startMs": 604,
+        "endMs": 924
+      },
+      {
+        "text": "دا",
+        "startMs": 1525,
+        "endMs": 1685
+      },
+      {
+        "text": "له",
+        "startMs": 1725,
+        "endMs": 1765
+      },
+      {
+        "text": "ملګرو",
+        "startMs": 1885,
+        "endMs": 2165
+      },
+      {
+        "text": "سره",
+        "startMs": 2285,
+        "endMs": 2485
+      },
+      {
+        "text": "ډېره",
+        "startMs": 2725,
+        "endMs": 3045
+      },
+      {
+        "text": "غیررسمي",
+        "startMs": 3085,
+        "endMs": 3605
+      },
+      {
+        "text": "کلمه",
+        "startMs": 3645,
+        "endMs": 3925
+      },
+      {
+        "text": "ده.",
+        "startMs": 4005,
+        "endMs": 4446
+      },
+      {
+        "text": "له",
+        "startMs": 4526,
+        "endMs": 4606
+      },
+      {
+        "text": "ډاکټر",
+        "startMs": 4646,
+        "endMs": 5166
+      },
+      {
+        "text": "یا",
+        "startMs": 5326,
+        "endMs": 5486
+      },
+      {
+        "text": "په",
+        "startMs": 5566,
+        "endMs": 5646
+      },
+      {
+        "text": "رسمي",
+        "startMs": 5726,
+        "endMs": 6046
+      },
+      {
+        "text": "ځای",
+        "startMs": 6086,
+        "endMs": 6286
+      },
+      {
+        "text": "کې",
+        "startMs": 6326,
+        "endMs": 6446
+      },
+      {
+        "text": "Bonjour",
+        "startMs": 7060,
+        "endMs": 7300
+      },
+      {
+        "text": "غوره",
+        "startMs": 7617,
+        "endMs": 7897
+      },
+      {
+        "text": "ده.",
+        "startMs": 7937,
+        "endMs": 8276
+      }
+    ],
+    "frames": 502
+  },
+  {
+    "chapter": 3,
+    "line": 0,
+    "frame": 3870,
+    "text": "دویمه کلمه لږ عجیبه ده!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "دویمه",
+        "startMs": 9,
+        "endMs": 489
+      },
+      {
+        "text": "کلمه",
+        "startMs": 529,
+        "endMs": 889
+      },
+      {
+        "text": "لږ",
+        "startMs": 1049,
+        "endMs": 1289
+      },
+      {
+        "text": "عجیبه",
+        "startMs": 1369,
+        "endMs": 1689
+      },
+      {
+        "text": "ده!",
+        "startMs": 1809,
+        "endMs": 2209
+      }
+    ],
+    "frames": 152
+  },
+  {
+    "chapter": 3,
+    "line": 1,
+    "frame": 4022,
+    "text": "«Askip»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Askip",
+        "startMs": 76,
+        "endMs": 516
+      }
+    ],
+    "frames": 56
+  },
+  {
+    "chapter": 3,
+    "line": 2,
+    "frame": 4078,
+    "text": "دا له «À ce qu'il paraît» څخه جوړه شوې لنډه کلمه ده.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "دا",
+        "startMs": 63,
+        "endMs": 303
+      },
+      {
+        "text": "له",
+        "startMs": 463,
+        "endMs": 623
+      },
+      {
+        "text": "À",
+        "startMs": 903,
+        "endMs": 943
+      },
+      {
+        "text": "ce",
+        "startMs": 1023,
+        "endMs": 1050
+      },
+      {
+        "text": "qu'il",
+        "startMs": 1076,
+        "endMs": 1263
+      },
+      {
+        "text": "paraît",
+        "startMs": 1383,
+        "endMs": 1543
+      },
+      {
+        "text": "څخه",
+        "startMs": 1663,
+        "endMs": 1863
+      },
+      {
+        "text": "جوړه",
+        "startMs": 1903,
+        "endMs": 2143
+      },
+      {
+        "text": "شوې",
+        "startMs": 2263,
+        "endMs": 2463
+      },
+      {
+        "text": "لنډه",
+        "startMs": 2623,
+        "endMs": 2943
+      },
+      {
+        "text": "کلمه",
+        "startMs": 3023,
+        "endMs": 3343
+      },
+      {
+        "text": "ده.",
+        "startMs": 3423,
+        "endMs": 3703
+      }
+    ],
+    "frames": 230
+  },
+  {
+    "chapter": 3,
+    "line": 3,
+    "frame": 4308,
+    "text": "یعنې: وایي چې... یا ظاهراً...",
+    "hold": 0,
+    "words": [
+      {
+        "text": "یعنې:",
+        "startMs": 69,
+        "endMs": 709
+      },
+      {
+        "text": "وایي",
+        "startMs": 949,
+        "endMs": 1269
+      },
+      {
+        "text": "چې...",
+        "startMs": 1349,
+        "endMs": 2149
+      },
+      {
+        "text": "یا",
+        "startMs": 2229,
+        "endMs": 2549
+      },
+      {
+        "text": "ظاهراً...",
+        "startMs": 2789,
+        "endMs": 3909
+      }
+    ],
+    "frames": 236
+  },
+  {
+    "chapter": 3,
+    "line": 4,
+    "frame": 4544,
+    "text": "مثلاً:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "مثلاً:",
+        "startMs": 56,
+        "endMs": 936
+      }
+    ],
+    "frames": 62
+  },
+  {
+    "chapter": 3,
+    "line": 5,
+    "frame": 4606,
+    "text": "«Askip, il vient demain.»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Askip,",
+        "startMs": 63,
+        "endMs": 543
+      },
+      {
+        "text": "il",
+        "startMs": 623,
+        "endMs": 703
+      },
+      {
+        "text": "vient",
+        "startMs": 743,
+        "endMs": 943
+      },
+      {
+        "text": "demain.",
+        "startMs": 1023,
+        "endMs": 1396
+      }
+    ],
+    "frames": 96
+  },
+  {
+    "chapter": 3,
+    "line": 6,
+    "frame": 4702,
+    "text": "یعنې: وایي چې هغه سبا راځي.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "یعنې:",
+        "startMs": 63,
+        "endMs": 783
+      },
+      {
+        "text": "وایي",
+        "startMs": 863,
+        "endMs": 1103
+      },
+      {
+        "text": "چې",
+        "startMs": 1143,
+        "endMs": 1263
+      },
+      {
+        "text": "هغه",
+        "startMs": 1303,
+        "endMs": 1503
+      },
+      {
+        "text": "سبا",
+        "startMs": 1583,
+        "endMs": 1903
+      },
+      {
+        "text": "راځي.",
+        "startMs": 2023,
+        "endMs": 2503
+      }
+    ],
+    "frames": 158
+  },
+  {
+    "chapter": 3,
+    "line": 7,
+    "frame": 4860,
+    "text": "یا:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "یا:",
+        "startMs": 69,
+        "endMs": 709
+      }
+    ],
+    "frames": 48
+  },
+  {
+    "chapter": 3,
+    "line": 8,
+    "frame": 4908,
+    "text": "«Askip, il a acheté une voiture.»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Askip,",
+        "startMs": 69,
+        "endMs": 549
+      },
+      {
+        "text": "il",
+        "startMs": 629,
+        "endMs": 709
+      },
+      {
+        "text": "a",
+        "startMs": 749,
+        "endMs": 789
+      },
+      {
+        "text": "acheté",
+        "startMs": 869,
+        "endMs": 1109
+      },
+      {
+        "text": "une",
+        "startMs": 1149,
+        "endMs": 1189
+      },
+      {
+        "text": "voiture.",
+        "startMs": 1269,
+        "endMs": 1909
+      }
+    ],
+    "frames": 122
+  },
+  {
+    "chapter": 3,
+    "line": 9,
+    "frame": 5030,
+    "text": "یعنې: وایي چې هغه موټر اخیستی دی.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "یعنې:",
+        "startMs": 76,
+        "endMs": 676
+      },
+      {
+        "text": "وایي",
+        "startMs": 756,
+        "endMs": 956
+      },
+      {
+        "text": "چې",
+        "startMs": 996,
+        "endMs": 1076
+      },
+      {
+        "text": "هغه",
+        "startMs": 1156,
+        "endMs": 1316
+      },
+      {
+        "text": "موټر",
+        "startMs": 1396,
+        "endMs": 1796
+      },
+      {
+        "text": "اخیستی",
+        "startMs": 1876,
+        "endMs": 2196
+      },
+      {
+        "text": "دی.",
+        "startMs": 2236,
+        "endMs": 2916
+      }
+    ],
+    "frames": 176
+  },
+  {
+    "chapter": 3,
+    "line": 10,
+    "frame": 5206,
+    "text": "اوس که ستا ملګری «Askip» ووایي، پوه شه چې هغه د یو اورېدلي خبر په اړه خبرې کوي.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "اوس",
+        "startMs": 23,
+        "endMs": 223
+      },
+      {
+        "text": "که",
+        "startMs": 263,
+        "endMs": 343
+      },
+      {
+        "text": "ستا",
+        "startMs": 383,
+        "endMs": 543
+      },
+      {
+        "text": "ملګری",
+        "startMs": 663,
+        "endMs": 1103
+      },
+      {
+        "text": "Askip",
+        "startMs": 1263,
+        "endMs": 1583
+      },
+      {
+        "text": "ووایي،",
+        "startMs": 1663,
+        "endMs": 2463
+      },
+      {
+        "text": "پوه",
+        "startMs": 2503,
+        "endMs": 2703
+      },
+      {
+        "text": "شه",
+        "startMs": 2783,
+        "endMs": 2863
+      },
+      {
+        "text": "چې",
+        "startMs": 2903,
+        "endMs": 2983
+      },
+      {
+        "text": "هغه",
+        "startMs": 3023,
+        "endMs": 3263
+      },
+      {
+        "text": "د",
+        "startMs": 3423,
+        "endMs": 3503
+      },
+      {
+        "text": "یو",
+        "startMs": 3543,
+        "endMs": 3663
+      },
+      {
+        "text": "اورېدلي",
+        "startMs": 3823,
+        "endMs": 4463
+      },
+      {
+        "text": "خبر",
+        "startMs": 4623,
+        "endMs": 4783
+      },
+      {
+        "text": "په",
+        "startMs": 4823,
+        "endMs": 4903
+      },
+      {
+        "text": "اړه",
+        "startMs": 4943,
+        "endMs": 5183
+      },
+      {
+        "text": "خبرې",
+        "startMs": 5343,
+        "endMs": 5583
+      },
+      {
+        "text": "کوي.",
+        "startMs": 5623,
+        "endMs": 6008
+      }
+    ],
+    "frames": 366
+  },
+  {
+    "chapter": 4,
+    "line": 0,
+    "frame": 5572,
+    "text": "درېیمه جمله:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "درېیمه",
+        "startMs": 8,
+        "endMs": 448
+      },
+      {
+        "text": "جمله:",
+        "startMs": 488,
+        "endMs": 808
+      }
+    ],
+    "frames": 78
+  },
+  {
+    "chapter": 4,
+    "line": 1,
+    "frame": 5650,
+    "text": "«J'ai le seum !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "J'ai",
+        "startMs": 69,
+        "endMs": 189
+      },
+      {
+        "text": "le",
+        "startMs": 269,
+        "endMs": 349
+      },
+      {
+        "text": "seum !",
+        "startMs": 589,
+        "endMs": 1282
+      }
+    ],
+    "frames": 96
+  },
+  {
+    "chapter": 4,
+    "line": 2,
+    "frame": 5746,
+    "text": "دا جمله هغه وخت کارېږي چې یو څوک ناهیلی وي، غوسه وي، یا یو کار یې خراب شوی وي.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "دا",
+        "startMs": 70,
+        "endMs": 150
+      },
+      {
+        "text": "جمله",
+        "startMs": 230,
+        "endMs": 550
+      },
+      {
+        "text": "هغه",
+        "startMs": 710,
+        "endMs": 910
+      },
+      {
+        "text": "وخت",
+        "startMs": 950,
+        "endMs": 1110
+      },
+      {
+        "text": "کارېږي",
+        "startMs": 1190,
+        "endMs": 1670
+      },
+      {
+        "text": "چې",
+        "startMs": 1830,
+        "endMs": 1990
+      },
+      {
+        "text": "یو",
+        "startMs": 2017,
+        "endMs": 2070
+      },
+      {
+        "text": "څوک",
+        "startMs": 2150,
+        "endMs": 2390
+      },
+      {
+        "text": "ناهیلی",
+        "startMs": 2550,
+        "endMs": 3030
+      },
+      {
+        "text": "وي،",
+        "startMs": 3110,
+        "endMs": 3505
+      },
+      {
+        "text": "غوسه",
+        "startMs": 3585,
+        "endMs": 3945
+      },
+      {
+        "text": "وي،",
+        "startMs": 3985,
+        "endMs": 4426
+      },
+      {
+        "text": "یا",
+        "startMs": 4506,
+        "endMs": 4586
+      },
+      {
+        "text": "یو",
+        "startMs": 4626,
+        "endMs": 4746
+      },
+      {
+        "text": "کار",
+        "startMs": 4826,
+        "endMs": 4986
+      },
+      {
+        "text": "یې",
+        "startMs": 5026,
+        "endMs": 5146
+      },
+      {
+        "text": "خراب",
+        "startMs": 5266,
+        "endMs": 5546
+      },
+      {
+        "text": "شوی",
+        "startMs": 5626,
+        "endMs": 5786
+      },
+      {
+        "text": "وي.",
+        "startMs": 5866,
+        "endMs": 6387
+      }
+    ],
+    "frames": 386
+  },
+  {
+    "chapter": 4,
+    "line": 3,
+    "frame": 6132,
+    "text": "مثلاً، تصور وکړه چې بس دې له مخې لاړ او ته ترې پاتې شوې.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "مثلاً،",
+        "startMs": 33,
+        "endMs": 753
+      },
+      {
+        "text": "تصور",
+        "startMs": 833,
+        "endMs": 1153
+      },
+      {
+        "text": "وکړه",
+        "startMs": 1233,
+        "endMs": 1473
+      },
+      {
+        "text": "چې",
+        "startMs": 1513,
+        "endMs": 1633
+      },
+      {
+        "text": "بس",
+        "startMs": 1793,
+        "endMs": 2033
+      },
+      {
+        "text": "دې",
+        "startMs": 2113,
+        "endMs": 2193
+      },
+      {
+        "text": "له",
+        "startMs": 2273,
+        "endMs": 2353
+      },
+      {
+        "text": "مخې",
+        "startMs": 2433,
+        "endMs": 2593
+      },
+      {
+        "text": "لاړ",
+        "startMs": 2753,
+        "endMs": 2993
+      },
+      {
+        "text": "او",
+        "startMs": 3073,
+        "endMs": 3153
+      },
+      {
+        "text": "ته",
+        "startMs": 3193,
+        "endMs": 3233
+      },
+      {
+        "text": "ترې",
+        "startMs": 3393,
+        "endMs": 3633
+      },
+      {
+        "text": "پاتې",
+        "startMs": 3673,
+        "endMs": 3953
+      },
+      {
+        "text": "شوې.",
+        "startMs": 4033,
+        "endMs": 4634
+      }
+    ],
+    "frames": 280
+  },
+  {
+    "chapter": 4,
+    "line": 4,
+    "frame": 6412,
+    "text": "ته وایې:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "ته",
+        "startMs": 48,
+        "endMs": 128
+      },
+      {
+        "text": "وایې:",
+        "startMs": 168,
+        "endMs": 633
+      }
+    ],
+    "frames": 52
+  },
+  {
+    "chapter": 4,
+    "line": 5,
+    "frame": 6464,
+    "text": "«Oh non ! J'ai le seum !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Oh",
+        "startMs": 62,
+        "endMs": 182
+      },
+      {
+        "text": "non !",
+        "startMs": 422,
+        "endMs": 902
+      },
+      {
+        "text": "J'ai",
+        "startMs": 1062,
+        "endMs": 1142
+      },
+      {
+        "text": "le",
+        "startMs": 1222,
+        "endMs": 1302
+      },
+      {
+        "text": "seum !",
+        "startMs": 1542,
+        "endMs": 2182
+      }
+    ],
+    "frames": 140
+  },
+  {
+    "chapter": 4,
+    "line": 6,
+    "frame": 6604,
+    "text": "یعنې: اوه نه! څومره خپه شوم!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "یعنې:",
+        "startMs": 49,
+        "endMs": 529
+      },
+      {
+        "text": "اوه",
+        "startMs": 656,
+        "endMs": 1056
+      },
+      {
+        "text": "نه!",
+        "startMs": 1296,
+        "endMs": 1696
+      },
+      {
+        "text": "څومره",
+        "startMs": 1856,
+        "endMs": 2256
+      },
+      {
+        "text": "خپه",
+        "startMs": 2336,
+        "endMs": 2496
+      },
+      {
+        "text": "شوم!",
+        "startMs": 2576,
+        "endMs": 2896
+      }
+    ],
+    "frames": 202
+  },
+  {
+    "chapter": 4,
+    "line": 7,
+    "frame": 6806,
+    "text": "یا ستا ملګری په یوه لوبه کې بایلي او وایي:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "یا",
+        "startMs": 50,
+        "endMs": 130
+      },
+      {
+        "text": "ستا",
+        "startMs": 210,
+        "endMs": 370
+      },
+      {
+        "text": "ملګری",
+        "startMs": 450,
+        "endMs": 770
+      },
+      {
+        "text": "په",
+        "startMs": 930,
+        "endMs": 1050
+      },
+      {
+        "text": "یوه",
+        "startMs": 1090,
+        "endMs": 1250
+      },
+      {
+        "text": "لوبه",
+        "startMs": 1330,
+        "endMs": 1610
+      },
+      {
+        "text": "کې",
+        "startMs": 1650,
+        "endMs": 1730
+      },
+      {
+        "text": "بایلي",
+        "startMs": 1770,
+        "endMs": 2130
+      },
+      {
+        "text": "او",
+        "startMs": 2362,
+        "endMs": 2522
+      },
+      {
+        "text": "وایي:",
+        "startMs": 2562,
+        "endMs": 2842
+      }
+    ],
+    "frames": 194
+  },
+  {
+    "chapter": 4,
+    "line": 8,
+    "frame": 7000,
+    "text": "«J'ai le seum !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "J'ai",
+        "startMs": 50,
+        "endMs": 130
+      },
+      {
+        "text": "le",
+        "startMs": 210,
+        "endMs": 290
+      },
+      {
+        "text": "seum !",
+        "startMs": 530,
+        "endMs": 1010
+      }
+    ],
+    "frames": 84
+  },
+  {
+    "chapter": 4,
+    "line": 9,
+    "frame": 7084,
+    "text": "اوس نو پوه شوې چې «le seum» د خپګان او ناهیلۍ احساس ښيي.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "اوس",
+        "startMs": 50,
+        "endMs": 210
+      },
+      {
+        "text": "نو",
+        "startMs": 290,
+        "endMs": 370
+      },
+      {
+        "text": "پوه",
+        "startMs": 410,
+        "endMs": 530
+      },
+      {
+        "text": "شوې",
+        "startMs": 610,
+        "endMs": 850
+      },
+      {
+        "text": "چې",
+        "startMs": 1090,
+        "endMs": 1250
+      },
+      {
+        "text": "le",
+        "startMs": 1357,
+        "endMs": 1410
+      },
+      {
+        "text": "seum",
+        "startMs": 1570,
+        "endMs": 1890
+      },
+      {
+        "text": "د",
+        "startMs": 2210,
+        "endMs": 2290
+      },
+      {
+        "text": "خپګان",
+        "startMs": 2370,
+        "endMs": 2930
+      },
+      {
+        "text": "او",
+        "startMs": 3010,
+        "endMs": 3170
+      },
+      {
+        "text": "ناهیلۍ",
+        "startMs": 3330,
+        "endMs": 3890
+      },
+      {
+        "text": "احساس",
+        "startMs": 3970,
+        "endMs": 4370
+      },
+      {
+        "text": "ښيي.",
+        "startMs": 4450,
+        "endMs": 4927
+      }
+    ],
+    "frames": 302
+  },
+  {
+    "chapter": 5,
+    "line": 0,
+    "frame": 7386,
+    "text": "څلورمه جمله:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "څلورمه",
+        "startMs": 0,
+        "endMs": 554
+      },
+      {
+        "text": "جمله:",
+        "startMs": 674,
+        "endMs": 1072
+      }
+    ],
+    "frames": 74
+  },
+  {
+    "chapter": 5,
+    "line": 1,
+    "frame": 7460,
+    "text": "«C'est une dinguerie !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "C'est",
+        "startMs": 46,
+        "endMs": 246
+      },
+      {
+        "text": "une",
+        "startMs": 326,
+        "endMs": 486
+      },
+      {
+        "text": "dinguerie !",
+        "startMs": 646,
+        "endMs": 1754
+      }
+    ],
+    "frames": 106
+  },
+  {
+    "chapter": 5,
+    "line": 2,
+    "frame": 7566,
+    "text": "دا هغه وخت کارېږي چې یو څه ډېر عجیب، حیرانوونکي، یا له توقع څخه زیات وي.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "دا",
+        "startMs": 41,
+        "endMs": 201
+      },
+      {
+        "text": "هغه",
+        "startMs": 281,
+        "endMs": 441
+      },
+      {
+        "text": "وخت",
+        "startMs": 521,
+        "endMs": 681
+      },
+      {
+        "text": "کارېږي",
+        "startMs": 761,
+        "endMs": 1161
+      },
+      {
+        "text": "چې",
+        "startMs": 1481,
+        "endMs": 1641
+      },
+      {
+        "text": "یو",
+        "startMs": 1681,
+        "endMs": 1801
+      },
+      {
+        "text": "څه",
+        "startMs": 1881,
+        "endMs": 2041
+      },
+      {
+        "text": "ډېر",
+        "startMs": 2201,
+        "endMs": 2521
+      },
+      {
+        "text": "عجیب،",
+        "startMs": 2601,
+        "endMs": 3390
+      },
+      {
+        "text": "حیرانوونکي،",
+        "startMs": 3470,
+        "endMs": 4634
+      },
+      {
+        "text": "یا",
+        "startMs": 4714,
+        "endMs": 4794
+      },
+      {
+        "text": "له",
+        "startMs": 4874,
+        "endMs": 4954
+      },
+      {
+        "text": "توقع",
+        "startMs": 5154,
+        "endMs": 5354
+      },
+      {
+        "text": "څخه",
+        "startMs": 5434,
+        "endMs": 5674
+      },
+      {
+        "text": "زیات",
+        "startMs": 5754,
+        "endMs": 6074
+      },
+      {
+        "text": "وي.",
+        "startMs": 6154,
+        "endMs": 6755
+      }
+    ],
+    "frames": 408
+  },
+  {
+    "chapter": 5,
+    "line": 3,
+    "frame": 7974,
+    "text": "مثلاً ستا ملګری یو ښکلی موټر ویني او وایي:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "مثلاً",
+        "startMs": 35,
+        "endMs": 355
+      },
+      {
+        "text": "ستا",
+        "startMs": 675,
+        "endMs": 915
+      },
+      {
+        "text": "ملګری",
+        "startMs": 1035,
+        "endMs": 1315
+      },
+      {
+        "text": "یو",
+        "startMs": 1395,
+        "endMs": 1555
+      },
+      {
+        "text": "ښکلی",
+        "startMs": 1635,
+        "endMs": 1995
+      },
+      {
+        "text": "موټر",
+        "startMs": 2035,
+        "endMs": 2355
+      },
+      {
+        "text": "ویني",
+        "startMs": 2395,
+        "endMs": 2675
+      },
+      {
+        "text": "او",
+        "startMs": 2835,
+        "endMs": 2995
+      },
+      {
+        "text": "وایي:",
+        "startMs": 3035,
+        "endMs": 3676
+      }
+    ],
+    "frames": 224
+  },
+  {
+    "chapter": 5,
+    "line": 4,
+    "frame": 8198,
+    "text": "«Wah ! C'est une dinguerie !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Wah !",
+        "startMs": 62,
+        "endMs": 609
+      },
+      {
+        "text": "C'est",
+        "startMs": 635,
+        "endMs": 822
+      },
+      {
+        "text": "une",
+        "startMs": 902,
+        "endMs": 1062
+      },
+      {
+        "text": "dinguerie !",
+        "startMs": 1142,
+        "endMs": 2090
+      }
+    ],
+    "frames": 126
+  },
+  {
+    "chapter": 5,
+    "line": 5,
+    "frame": 8324,
+    "text": "یعنې: واو! دا خو بېخي حیرانوونکی دی!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "یعنې:",
+        "startMs": 43,
+        "endMs": 580
+      },
+      {
+        "text": "واو!",
+        "startMs": 820,
+        "endMs": 1380
+      },
+      {
+        "text": "دا",
+        "startMs": 1700,
+        "endMs": 1780
+      },
+      {
+        "text": "خو",
+        "startMs": 1820,
+        "endMs": 1940
+      },
+      {
+        "text": "بېخي",
+        "startMs": 2100,
+        "endMs": 2500
+      },
+      {
+        "text": "حیرانوونکی",
+        "startMs": 2540,
+        "endMs": 3220
+      },
+      {
+        "text": "دی!",
+        "startMs": 3260,
+        "endMs": 3745
+      }
+    ],
+    "frames": 240
+  },
+  {
+    "chapter": 5,
+    "line": 6,
+    "frame": 8564,
+    "text": "یا د یوې عجیبې پېښې کیسه اورې:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "یا",
+        "startMs": 61,
+        "endMs": 301
+      },
+      {
+        "text": "د",
+        "startMs": 381,
+        "endMs": 461
+      },
+      {
+        "text": "یوې",
+        "startMs": 501,
+        "endMs": 701
+      },
+      {
+        "text": "عجیبې",
+        "startMs": 781,
+        "endMs": 1181
+      },
+      {
+        "text": "پېښې",
+        "startMs": 1261,
+        "endMs": 1581
+      },
+      {
+        "text": "کیسه",
+        "startMs": 1621,
+        "endMs": 1821
+      },
+      {
+        "text": "اورې:",
+        "startMs": 1941,
+        "endMs": 2502
+      }
+    ],
+    "frames": 154
+  },
+  {
+    "chapter": 5,
+    "line": 7,
+    "frame": 8718,
+    "text": "«Mais c'est une dinguerie !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Mais",
+        "startMs": 42,
+        "endMs": 95
+      },
+      {
+        "text": "c'est",
+        "startMs": 175,
+        "endMs": 335
+      },
+      {
+        "text": "une",
+        "startMs": 455,
+        "endMs": 575
+      },
+      {
+        "text": "dinguerie !",
+        "startMs": 655,
+        "endMs": 1523
+      }
+    ],
+    "frames": 92
+  },
+  {
+    "chapter": 5,
+    "line": 8,
+    "frame": 8810,
+    "text": "یعنې: دا خو عجیبه خبره ده!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "یعنې:",
+        "startMs": 42,
+        "endMs": 646
+      },
+      {
+        "text": "دا",
+        "startMs": 726,
+        "endMs": 806
+      },
+      {
+        "text": "خو",
+        "startMs": 846,
+        "endMs": 966
+      },
+      {
+        "text": "عجیبه",
+        "startMs": 1046,
+        "endMs": 1526
+      },
+      {
+        "text": "خبره",
+        "startMs": 1686,
+        "endMs": 1886
+      },
+      {
+        "text": "ده!",
+        "startMs": 1926,
+        "endMs": 2487
+      }
+    ],
+    "frames": 172
+  },
+  {
+    "chapter": 5,
+    "line": 9,
+    "frame": 8982,
+    "text": "دا جمله د حیرانتیا لپاره په مختلفو حالاتو کې کارولای شې.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "دا",
+        "startMs": 60,
+        "endMs": 140
+      },
+      {
+        "text": "جمله",
+        "startMs": 220,
+        "endMs": 540
+      },
+      {
+        "text": "د",
+        "startMs": 700,
+        "endMs": 780
+      },
+      {
+        "text": "حیرانتیا",
+        "startMs": 820,
+        "endMs": 1393
+      },
+      {
+        "text": "لپاره",
+        "startMs": 1447,
+        "endMs": 1820
+      },
+      {
+        "text": "په",
+        "startMs": 1860,
+        "endMs": 1980
+      },
+      {
+        "text": "مختلفو",
+        "startMs": 2020,
+        "endMs": 2540
+      },
+      {
+        "text": "حالاتو",
+        "startMs": 2660,
+        "endMs": 2967
+      },
+      {
+        "text": "کې",
+        "startMs": 2993,
+        "endMs": 3100
+      },
+      {
+        "text": "کارولای",
+        "startMs": 3140,
+        "endMs": 3660
+      },
+      {
+        "text": "شې.",
+        "startMs": 3700,
+        "endMs": 4071
+      }
+    ],
+    "frames": 250
+  },
+  {
+    "chapter": 6,
+    "line": 0,
+    "frame": 9232,
+    "text": "پنځمه جمله ډېره مهمه ده!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "پنځمه",
+        "startMs": 5,
+        "endMs": 485
+      },
+      {
+        "text": "جمله",
+        "startMs": 605,
+        "endMs": 805
+      },
+      {
+        "text": "ډېره",
+        "startMs": 1125,
+        "endMs": 1445
+      },
+      {
+        "text": "مهمه",
+        "startMs": 1485,
+        "endMs": 1805
+      },
+      {
+        "text": "ده!",
+        "startMs": 1845,
+        "endMs": 2205
+      }
+    ],
+    "frames": 144
+  },
+  {
+    "chapter": 6,
+    "line": 1,
+    "frame": 9376,
+    "text": "«C'est carré !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "C'est",
+        "startMs": 46,
+        "endMs": 286
+      },
+      {
+        "text": "carré !",
+        "startMs": 326,
+        "endMs": 1234
+      }
+    ],
+    "frames": 76
+  },
+  {
+    "chapter": 6,
+    "line": 2,
+    "frame": 9452,
+    "text": "د «Carré» عادي معنا مربع ده.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "د",
+        "startMs": 20,
+        "endMs": 100
+      },
+      {
+        "text": "Carré",
+        "startMs": 300,
+        "endMs": 660
+      },
+      {
+        "text": "عادي",
+        "startMs": 900,
+        "endMs": 1220
+      },
+      {
+        "text": "معنا",
+        "startMs": 1300,
+        "endMs": 1540
+      },
+      {
+        "text": "مربع",
+        "startMs": 1700,
+        "endMs": 2180
+      },
+      {
+        "text": "ده.",
+        "startMs": 2260,
+        "endMs": 2781
+      }
+    ],
+    "frames": 170
+  },
+  {
+    "chapter": 6,
+    "line": 3,
+    "frame": 9622,
+    "text": "خو په دې جمله کې دا معنا نه لري!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "خو",
+        "startMs": 27,
+        "endMs": 107
+      },
+      {
+        "text": "په",
+        "startMs": 187,
+        "endMs": 267
+      },
+      {
+        "text": "دې",
+        "startMs": 347,
+        "endMs": 427
+      },
+      {
+        "text": "جمله",
+        "startMs": 547,
+        "endMs": 747
+      },
+      {
+        "text": "کې",
+        "startMs": 787,
+        "endMs": 907
+      },
+      {
+        "text": "دا",
+        "startMs": 1147,
+        "endMs": 1307
+      },
+      {
+        "text": "معنا",
+        "startMs": 1387,
+        "endMs": 1627
+      },
+      {
+        "text": "نه",
+        "startMs": 1707,
+        "endMs": 1787
+      },
+      {
+        "text": "لري!",
+        "startMs": 1867,
+        "endMs": 2628
+      }
+    ],
+    "frames": 158
+  },
+  {
+    "chapter": 6,
+    "line": 4,
+    "frame": 9780,
+    "text": "کله چې یو کار سم او برابر وي، یا پلان مو جوړ شوی وي، ویلی شې:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "کله",
+        "startMs": 35,
+        "endMs": 235
+      },
+      {
+        "text": "چې",
+        "startMs": 275,
+        "endMs": 355
+      },
+      {
+        "text": "یو",
+        "startMs": 395,
+        "endMs": 475
+      },
+      {
+        "text": "کار",
+        "startMs": 555,
+        "endMs": 795
+      },
+      {
+        "text": "سم",
+        "startMs": 955,
+        "endMs": 1195
+      },
+      {
+        "text": "او",
+        "startMs": 1275,
+        "endMs": 1435
+      },
+      {
+        "text": "برابر",
+        "startMs": 1515,
+        "endMs": 1915
+      },
+      {
+        "text": "وي،",
+        "startMs": 1995,
+        "endMs": 2304
+      },
+      {
+        "text": "یا",
+        "startMs": 2462,
+        "endMs": 2622
+      },
+      {
+        "text": "پلان",
+        "startMs": 2702,
+        "endMs": 3022
+      },
+      {
+        "text": "مو",
+        "startMs": 3102,
+        "endMs": 3182
+      },
+      {
+        "text": "جوړ",
+        "startMs": 3262,
+        "endMs": 3382
+      },
+      {
+        "text": "شوی",
+        "startMs": 3422,
+        "endMs": 3662
+      },
+      {
+        "text": "وي،",
+        "startMs": 3742,
+        "endMs": 4108
+      },
+      {
+        "text": "ویلی",
+        "startMs": 4148,
+        "endMs": 4348
+      },
+      {
+        "text": "شې:",
+        "startMs": 4428,
+        "endMs": 4952
+      }
+    ],
+    "frames": 300
+  },
+  {
+    "chapter": 6,
+    "line": 5,
+    "frame": 10080,
+    "text": "«C'est carré !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "C'est",
+        "startMs": 72,
+        "endMs": 192
+      },
+      {
+        "text": "carré !",
+        "startMs": 232,
+        "endMs": 1060
+      }
+    ],
+    "frames": 66
+  },
+  {
+    "chapter": 6,
+    "line": 6,
+    "frame": 10146,
+    "text": "مثلاً، ملګری دې درته وایي:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "مثلاً،",
+        "startMs": 13,
+        "endMs": 573
+      },
+      {
+        "text": "ملګری",
+        "startMs": 722,
+        "endMs": 1042
+      },
+      {
+        "text": "دې",
+        "startMs": 1122,
+        "endMs": 1202
+      },
+      {
+        "text": "درته",
+        "startMs": 1282,
+        "endMs": 1442
+      },
+      {
+        "text": "وایي:",
+        "startMs": 1522,
+        "endMs": 2203
+      }
+    ],
+    "frames": 134
+  },
+  {
+    "chapter": 6,
+    "line": 7,
+    "frame": 10280,
+    "text": "«On se retrouve à 18 heures ?»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "On",
+        "startMs": 23,
+        "endMs": 50
+      },
+      {
+        "text": "se",
+        "startMs": 130,
+        "endMs": 210
+      },
+      {
+        "text": "retrouve",
+        "startMs": 290,
+        "endMs": 610
+      },
+      {
+        "text": "à",
+        "startMs": 690,
+        "endMs": 770
+      },
+      {
+        "text": "18",
+        "startMs": 850,
+        "endMs": 1170
+      },
+      {
+        "text": "heures ?",
+        "startMs": 1210,
+        "endMs": 1410
+      }
+    ],
+    "frames": 102
+  },
+  {
+    "chapter": 6,
+    "line": 8,
+    "frame": 10382,
+    "text": "یعنې: ماښام شپږ بجې سره ګورو؟",
+    "hold": 0,
+    "words": [
+      {
+        "text": "یعنې:",
+        "startMs": 71,
+        "endMs": 543
+      },
+      {
+        "text": "ماښام",
+        "startMs": 703,
+        "endMs": 1023
+      },
+      {
+        "text": "شپږ",
+        "startMs": 1103,
+        "endMs": 1290
+      },
+      {
+        "text": "بجې",
+        "startMs": 1343,
+        "endMs": 1583
+      },
+      {
+        "text": "سره",
+        "startMs": 1663,
+        "endMs": 1783
+      },
+      {
+        "text": "ګورو؟",
+        "startMs": 1823,
+        "endMs": 2143
+      }
+    ],
+    "frames": 146
+  },
+  {
+    "chapter": 6,
+    "line": 9,
+    "frame": 10528,
+    "text": "ته ځواب ورکوې:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "ته",
+        "startMs": 70,
+        "endMs": 230
+      },
+      {
+        "text": "ځواب",
+        "startMs": 270,
+        "endMs": 470
+      },
+      {
+        "text": "ورکوې:",
+        "startMs": 550,
+        "endMs": 1151
+      }
+    ],
+    "frames": 74
+  },
+  {
+    "chapter": 6,
+    "line": 10,
+    "frame": 10602,
+    "text": "«Ouais, c'est carré !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Ouais,",
+        "startMs": 51,
+        "endMs": 390
+      },
+      {
+        "text": "c'est",
+        "startMs": 470,
+        "endMs": 630
+      },
+      {
+        "text": "carré !",
+        "startMs": 670,
+        "endMs": 1331
+      }
+    ],
+    "frames": 82
+  },
+  {
+    "chapter": 6,
+    "line": 11,
+    "frame": 10684,
+    "text": "یعنې: هو، سمه ده، خبره پخه ده!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "یعنې:",
+        "startMs": 4,
+        "endMs": 558
+      },
+      {
+        "text": "هو،",
+        "startMs": 678,
+        "endMs": 1038
+      },
+      {
+        "text": "سمه",
+        "startMs": 1158,
+        "endMs": 1358
+      },
+      {
+        "text": "ده،",
+        "startMs": 1438,
+        "endMs": 1758
+      },
+      {
+        "text": "خبره",
+        "startMs": 1878,
+        "endMs": 2078
+      },
+      {
+        "text": "پخه",
+        "startMs": 2158,
+        "endMs": 2398
+      },
+      {
+        "text": "ده!",
+        "startMs": 2478,
+        "endMs": 2805
+      }
+    ],
+    "frames": 174
+  },
+  {
+    "chapter": 7,
+    "line": 0,
+    "frame": 10858,
+    "text": "شپږمه کلمه:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "شپږمه",
+        "startMs": 5,
+        "endMs": 405
+      },
+      {
+        "text": "کلمه:",
+        "startMs": 485,
+        "endMs": 885
+      }
+    ],
+    "frames": 80
+  },
+  {
+    "chapter": 7,
+    "line": 1,
+    "frame": 10938,
+    "text": "«Chelou»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Chelou",
+        "startMs": 72,
+        "endMs": 472
+      }
+    ],
+    "frames": 34
+  },
+  {
+    "chapter": 7,
+    "line": 2,
+    "frame": 10972,
+    "text": "دا د عجیب یا مشکوک شي لپاره کارېږي.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "دا",
+        "startMs": 66,
+        "endMs": 626
+      },
+      {
+        "text": "د",
+        "startMs": 746,
+        "endMs": 906
+      },
+      {
+        "text": "عجیب",
+        "startMs": 1066,
+        "endMs": 1706
+      },
+      {
+        "text": "یا",
+        "startMs": 1786,
+        "endMs": 1946
+      },
+      {
+        "text": "مشکوک",
+        "startMs": 2106,
+        "endMs": 2426
+      },
+      {
+        "text": "شي",
+        "startMs": 2506,
+        "endMs": 2586
+      },
+      {
+        "text": "لپاره",
+        "startMs": 2666,
+        "endMs": 2946
+      },
+      {
+        "text": "کارېږي.",
+        "startMs": 2986,
+        "endMs": 3827
+      }
+    ],
+    "frames": 232
+  },
+  {
+    "chapter": 7,
+    "line": 3,
+    "frame": 11204,
+    "text": "مثلاً، یو څوک عجیبه چلند کوي.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "مثلاً،",
+        "startMs": 41,
+        "endMs": 761
+      },
+      {
+        "text": "یو",
+        "startMs": 841,
+        "endMs": 1001
+      },
+      {
+        "text": "څوک",
+        "startMs": 1081,
+        "endMs": 1401
+      },
+      {
+        "text": "عجیبه",
+        "startMs": 1521,
+        "endMs": 1881
+      },
+      {
+        "text": "چلند",
+        "startMs": 1961,
+        "endMs": 2281
+      },
+      {
+        "text": "کوي.",
+        "startMs": 2321,
+        "endMs": 2962
+      }
+    ],
+    "frames": 180
+  },
+  {
+    "chapter": 7,
+    "line": 4,
+    "frame": 11384,
+    "text": "ته خپل ملګري ته وایې:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "ته",
+        "startMs": 42,
+        "endMs": 122
+      },
+      {
+        "text": "خپل",
+        "startMs": 162,
+        "endMs": 322
+      },
+      {
+        "text": "ملګري",
+        "startMs": 362,
+        "endMs": 682
+      },
+      {
+        "text": "ته",
+        "startMs": 762,
+        "endMs": 842
+      },
+      {
+        "text": "وایې:",
+        "startMs": 882,
+        "endMs": 1523
+      }
+    ],
+    "frames": 94
+  },
+  {
+    "chapter": 7,
+    "line": 5,
+    "frame": 11478,
+    "text": "«C'est chelou !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "C'est",
+        "startMs": 36,
+        "endMs": 276
+      },
+      {
+        "text": "chelou !",
+        "startMs": 356,
+        "endMs": 756
+      }
+    ],
+    "frames": 64
+  },
+  {
+    "chapter": 7,
+    "line": 6,
+    "frame": 11542,
+    "text": "یعنې: دا خو عجیبه ده!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "یعنې:",
+        "startMs": 50,
+        "endMs": 664
+      },
+      {
+        "text": "دا",
+        "startMs": 744,
+        "endMs": 824
+      },
+      {
+        "text": "خو",
+        "startMs": 864,
+        "endMs": 984
+      },
+      {
+        "text": "عجیبه",
+        "startMs": 1104,
+        "endMs": 1544
+      },
+      {
+        "text": "ده!",
+        "startMs": 1624,
+        "endMs": 1784
+      }
+    ],
+    "frames": 126
+  },
+  {
+    "chapter": 7,
+    "line": 7,
+    "frame": 11668,
+    "text": "یا:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "یا:",
+        "startMs": 45,
+        "endMs": 729
+      }
+    ],
+    "frames": 46
+  },
+  {
+    "chapter": 7,
+    "line": 8,
+    "frame": 11714,
+    "text": "«Cette histoire est chelou.»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Cette",
+        "startMs": 69,
+        "endMs": 122
+      },
+      {
+        "text": "histoire",
+        "startMs": 202,
+        "endMs": 522
+      },
+      {
+        "text": "est",
+        "startMs": 602,
+        "endMs": 682
+      },
+      {
+        "text": "chelou.",
+        "startMs": 722,
+        "endMs": 1082
+      }
+    ],
+    "frames": 82
+  },
+  {
+    "chapter": 7,
+    "line": 9,
+    "frame": 11796,
+    "text": "یعنې: دا کیسه عجیبه ده.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "یعنې:",
+        "startMs": 76,
+        "endMs": 688
+      },
+      {
+        "text": "دا",
+        "startMs": 768,
+        "endMs": 848
+      },
+      {
+        "text": "کیسه",
+        "startMs": 928,
+        "endMs": 1248
+      },
+      {
+        "text": "عجیبه",
+        "startMs": 1328,
+        "endMs": 1728
+      },
+      {
+        "text": "ده.",
+        "startMs": 1808,
+        "endMs": 2168
+      }
+    ],
+    "frames": 140
+  },
+  {
+    "chapter": 7,
+    "line": 10,
+    "frame": 11936,
+    "text": "په عادي فرانسوي کې ورته «C'est bizarre» هم ویلای شې.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "په",
+        "startMs": 75,
+        "endMs": 235
+      },
+      {
+        "text": "عادي",
+        "startMs": 275,
+        "endMs": 475
+      },
+      {
+        "text": "فرانسوي",
+        "startMs": 555,
+        "endMs": 955
+      },
+      {
+        "text": "کې",
+        "startMs": 995,
+        "endMs": 1115
+      },
+      {
+        "text": "ورته",
+        "startMs": 1195,
+        "endMs": 1435
+      },
+      {
+        "text": "C'est",
+        "startMs": 1854,
+        "endMs": 2054
+      },
+      {
+        "text": "bizarre",
+        "startMs": 2094,
+        "endMs": 2534
+      },
+      {
+        "text": "هم",
+        "startMs": 2734,
+        "endMs": 2854
+      },
+      {
+        "text": "ویلای",
+        "startMs": 2894,
+        "endMs": 3174
+      },
+      {
+        "text": "شې.",
+        "startMs": 3214,
+        "endMs": 3597
+      }
+    ],
+    "frames": 222
+  },
+  {
+    "chapter": 8,
+    "line": 0,
+    "frame": 12158,
+    "text": "اوومه کلمه:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "اوومه",
+        "startMs": 0,
+        "endMs": 317
+      },
+      {
+        "text": "کلمه:",
+        "startMs": 397,
+        "endMs": 797
+      }
+    ],
+    "frames": 76
+  },
+  {
+    "chapter": 8,
+    "line": 1,
+    "frame": 12234,
+    "text": "«Chokbar !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Chokbar !",
+        "startMs": 64,
+        "endMs": 1184
+      }
+    ],
+    "frames": 84
+  },
+  {
+    "chapter": 8,
+    "line": 2,
+    "frame": 12318,
+    "text": "دا کلمه ځوانان هغه وخت کاروي چې ډېر حیران یا شاک شوي وي.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "دا",
+        "startMs": 65,
+        "endMs": 225
+      },
+      {
+        "text": "کلمه",
+        "startMs": 265,
+        "endMs": 625
+      },
+      {
+        "text": "ځوانان",
+        "startMs": 865,
+        "endMs": 1265
+      },
+      {
+        "text": "هغه",
+        "startMs": 1345,
+        "endMs": 1505
+      },
+      {
+        "text": "وخت",
+        "startMs": 1585,
+        "endMs": 1745
+      },
+      {
+        "text": "کاروي",
+        "startMs": 1825,
+        "endMs": 2225
+      },
+      {
+        "text": "چې",
+        "startMs": 2265,
+        "endMs": 2385
+      },
+      {
+        "text": "ډېر",
+        "startMs": 2545,
+        "endMs": 2785
+      },
+      {
+        "text": "حیران",
+        "startMs": 2865,
+        "endMs": 3345
+      },
+      {
+        "text": "یا",
+        "startMs": 3665,
+        "endMs": 3825
+      },
+      {
+        "text": "شاک",
+        "startMs": 3905,
+        "endMs": 4145
+      },
+      {
+        "text": "شوي",
+        "startMs": 4225,
+        "endMs": 4465
+      },
+      {
+        "text": "وي.",
+        "startMs": 4545,
+        "endMs": 5066
+      }
+    ],
+    "frames": 306
+  },
+  {
+    "chapter": 8,
+    "line": 3,
+    "frame": 12624,
+    "text": "مثلاً، ستا ملګری درته وایي چې په یوه ورځ کې یې لس زره یورو ګټلي!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "مثلاً،",
+        "startMs": 46,
+        "endMs": 766
+      },
+      {
+        "text": "ستا",
+        "startMs": 846,
+        "endMs": 1006
+      },
+      {
+        "text": "ملګری",
+        "startMs": 1086,
+        "endMs": 1366
+      },
+      {
+        "text": "درته",
+        "startMs": 1406,
+        "endMs": 1646
+      },
+      {
+        "text": "وایي",
+        "startMs": 1686,
+        "endMs": 1926
+      },
+      {
+        "text": "چې",
+        "startMs": 1966,
+        "endMs": 2126
+      },
+      {
+        "text": "په",
+        "startMs": 2166,
+        "endMs": 2246
+      },
+      {
+        "text": "یوه",
+        "startMs": 2286,
+        "endMs": 2526
+      },
+      {
+        "text": "ورځ",
+        "startMs": 2606,
+        "endMs": 2766
+      },
+      {
+        "text": "کې",
+        "startMs": 2806,
+        "endMs": 2926
+      },
+      {
+        "text": "یې",
+        "startMs": 2966,
+        "endMs": 3086
+      },
+      {
+        "text": "لس",
+        "startMs": 3326,
+        "endMs": 3566
+      },
+      {
+        "text": "زره",
+        "startMs": 3646,
+        "endMs": 3806
+      },
+      {
+        "text": "یورو",
+        "startMs": 3886,
+        "endMs": 4206
+      },
+      {
+        "text": "ګټلي!",
+        "startMs": 4286,
+        "endMs": 5047
+      }
+    ],
+    "frames": 306
+  },
+  {
+    "chapter": 8,
+    "line": 4,
+    "frame": 12930,
+    "text": "ته ورته وایې:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "ته",
+        "startMs": 27,
+        "endMs": 107
+      },
+      {
+        "text": "ورته",
+        "startMs": 187,
+        "endMs": 347
+      },
+      {
+        "text": "وایې:",
+        "startMs": 427,
+        "endMs": 1108
+      }
+    ],
+    "frames": 70
+  },
+  {
+    "chapter": 8,
+    "line": 5,
+    "frame": 13000,
+    "text": "«Je suis chokbar !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Je",
+        "startMs": 48,
+        "endMs": 101
+      },
+      {
+        "text": "suis",
+        "startMs": 181,
+        "endMs": 421
+      },
+      {
+        "text": "chokbar !",
+        "startMs": 501,
+        "endMs": 1456
+      }
+    ],
+    "frames": 96
+  },
+  {
+    "chapter": 8,
+    "line": 6,
+    "frame": 13096,
+    "text": "یعنې: زه خو بیخي حیران شوم!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "یعنې:",
+        "startMs": 62,
+        "endMs": 702
+      },
+      {
+        "text": "زه",
+        "startMs": 782,
+        "endMs": 942
+      },
+      {
+        "text": "خو",
+        "startMs": 982,
+        "endMs": 1142
+      },
+      {
+        "text": "بیخي",
+        "startMs": 1262,
+        "endMs": 1742
+      },
+      {
+        "text": "حیران",
+        "startMs": 1782,
+        "endMs": 2142
+      },
+      {
+        "text": "شوم!",
+        "startMs": 2182,
+        "endMs": 2983
+      }
+    ],
+    "frames": 180
+  },
+  {
+    "chapter": 8,
+    "line": 7,
+    "frame": 13276,
+    "text": "په عادي فرانسوي کې ویلی شې:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "په",
+        "startMs": 23,
+        "endMs": 143
+      },
+      {
+        "text": "عادي",
+        "startMs": 183,
+        "endMs": 383
+      },
+      {
+        "text": "فرانسوي",
+        "startMs": 463,
+        "endMs": 863
+      },
+      {
+        "text": "کې",
+        "startMs": 903,
+        "endMs": 983
+      },
+      {
+        "text": "ویلی",
+        "startMs": 1023,
+        "endMs": 1223
+      },
+      {
+        "text": "شې:",
+        "startMs": 1263,
+        "endMs": 1864
+      }
+    ],
+    "frames": 114
+  },
+  {
+    "chapter": 8,
+    "line": 8,
+    "frame": 13390,
+    "text": "«Je suis choqué !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Je",
+        "startMs": 44,
+        "endMs": 124
+      },
+      {
+        "text": "suis",
+        "startMs": 204,
+        "endMs": 444
+      },
+      {
+        "text": "choqué !",
+        "startMs": 524,
+        "endMs": 1184
+      }
+    ],
+    "frames": 84
+  },
+  {
+    "chapter": 8,
+    "line": 9,
+    "frame": 13474,
+    "text": "خو «Chokbar» ډېره غیررسمي او ځوانانه کلمه ده.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "خو",
+        "startMs": 44,
+        "endMs": 284
+      },
+      {
+        "text": "Chokbar",
+        "startMs": 604,
+        "endMs": 1164
+      },
+      {
+        "text": "ډېره",
+        "startMs": 1564,
+        "endMs": 1964
+      },
+      {
+        "text": "غیررسمي",
+        "startMs": 2004,
+        "endMs": 2684
+      },
+      {
+        "text": "او",
+        "startMs": 2764,
+        "endMs": 3004
+      },
+      {
+        "text": "ځوانانه",
+        "startMs": 3084,
+        "endMs": 3604
+      },
+      {
+        "text": "کلمه",
+        "startMs": 3644,
+        "endMs": 3964
+      },
+      {
+        "text": "ده.",
+        "startMs": 4044,
+        "endMs": 4292
+      }
+    ],
+    "frames": 264
+  },
+  {
+    "chapter": 9,
+    "line": 0,
+    "frame": 13738,
+    "text": "اتمه او وروستۍ اصطلاح:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "اتمه",
+        "startMs": 0,
+        "endMs": 432
+      },
+      {
+        "text": "او",
+        "startMs": 552,
+        "endMs": 672
+      },
+      {
+        "text": "وروستۍ",
+        "startMs": 712,
+        "endMs": 1232
+      },
+      {
+        "text": "اصطلاح:",
+        "startMs": 1272,
+        "endMs": 2193
+      }
+    ],
+    "frames": 134
+  },
+  {
+    "chapter": 9,
+    "line": 1,
+    "frame": 13872,
+    "text": "«De ouf !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "De",
+        "startMs": 40,
+        "endMs": 120
+      },
+      {
+        "text": "ouf !",
+        "startMs": 357,
+        "endMs": 1331
+      }
+    ],
+    "frames": 84
+  },
+  {
+    "chapter": 9,
+    "line": 2,
+    "frame": 13956,
+    "text": "دا د «De fou» غیررسمي بڼه ده.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "دا",
+        "startMs": 38,
+        "endMs": 278
+      },
+      {
+        "text": "د",
+        "startMs": 518,
+        "endMs": 678
+      },
+      {
+        "text": "De",
+        "startMs": 998,
+        "endMs": 1078
+      },
+      {
+        "text": "fou",
+        "startMs": 1238,
+        "endMs": 1478
+      },
+      {
+        "text": "غیررسمي",
+        "startMs": 1844,
+        "endMs": 2404
+      },
+      {
+        "text": "بڼه",
+        "startMs": 2444,
+        "endMs": 2644
+      },
+      {
+        "text": "ده.",
+        "startMs": 2724,
+        "endMs": 3245
+      }
+    ],
+    "frames": 196
+  },
+  {
+    "chapter": 9,
+    "line": 3,
+    "frame": 14152,
+    "text": "کله چې غواړې ووایې یو څه بېخي ډېر ښه، ښکلی، یا حیرانوونکی دی، دا اصطلاح کارولای شې.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "کله",
+        "startMs": 18,
+        "endMs": 218
+      },
+      {
+        "text": "چې",
+        "startMs": 258,
+        "endMs": 378
+      },
+      {
+        "text": "غواړې",
+        "startMs": 418,
+        "endMs": 738
+      },
+      {
+        "text": "ووایې",
+        "startMs": 778,
+        "endMs": 1178
+      },
+      {
+        "text": "یو",
+        "startMs": 1218,
+        "endMs": 1338
+      },
+      {
+        "text": "څه",
+        "startMs": 1418,
+        "endMs": 1578
+      },
+      {
+        "text": "بېخي",
+        "startMs": 1738,
+        "endMs": 2138
+      },
+      {
+        "text": "ډېر",
+        "startMs": 2178,
+        "endMs": 2378
+      },
+      {
+        "text": "ښه،",
+        "startMs": 2458,
+        "endMs": 2938
+      },
+      {
+        "text": "ښکلی،",
+        "startMs": 3018,
+        "endMs": 3818
+      },
+      {
+        "text": "یا",
+        "startMs": 3898,
+        "endMs": 4058
+      },
+      {
+        "text": "حیرانوونکی",
+        "startMs": 4218,
+        "endMs": 4938
+      },
+      {
+        "text": "دی،",
+        "startMs": 4978,
+        "endMs": 5459
+      },
+      {
+        "text": "دا",
+        "startMs": 5539,
+        "endMs": 5699
+      },
+      {
+        "text": "اصطلاح",
+        "startMs": 5779,
+        "endMs": 6099
+      },
+      {
+        "text": "کارولای",
+        "startMs": 6179,
+        "endMs": 6659
+      },
+      {
+        "text": "شې.",
+        "startMs": 6699,
+        "endMs": 7260
+      }
+    ],
+    "frames": 438
+  },
+  {
+    "chapter": 9,
+    "line": 4,
+    "frame": 14590,
+    "text": "مثلاً:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "مثلاً:",
+        "startMs": 40,
+        "endMs": 961
+      }
+    ],
+    "frames": 60
+  },
+  {
+    "chapter": 9,
+    "line": 5,
+    "frame": 14650,
+    "text": "«Ce film est bien de ouf !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Ce",
+        "startMs": 68,
+        "endMs": 121
+      },
+      {
+        "text": "film",
+        "startMs": 281,
+        "endMs": 521
+      },
+      {
+        "text": "est",
+        "startMs": 641,
+        "endMs": 761
+      },
+      {
+        "text": "bien",
+        "startMs": 801,
+        "endMs": 1001
+      },
+      {
+        "text": "de",
+        "startMs": 1081,
+        "endMs": 1161
+      },
+      {
+        "text": "ouf !",
+        "startMs": 1321,
+        "endMs": 2022
+      }
+    ],
+    "frames": 122
+  },
+  {
+    "chapter": 9,
+    "line": 6,
+    "frame": 14772,
+    "text": "یعنې: دا فلم بېخي ډېر ښه دی!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "یعنې:",
+        "startMs": 29,
+        "endMs": 650
+      },
+      {
+        "text": "دا",
+        "startMs": 730,
+        "endMs": 810
+      },
+      {
+        "text": "فلم",
+        "startMs": 890,
+        "endMs": 1210
+      },
+      {
+        "text": "بېخي",
+        "startMs": 1370,
+        "endMs": 1770
+      },
+      {
+        "text": "ډېر",
+        "startMs": 1810,
+        "endMs": 1970
+      },
+      {
+        "text": "ښه",
+        "startMs": 2010,
+        "endMs": 2130
+      },
+      {
+        "text": "دی!",
+        "startMs": 2170,
+        "endMs": 2930
+      }
+    ],
+    "frames": 178
+  },
+  {
+    "chapter": 9,
+    "line": 7,
+    "frame": 14950,
+    "text": "اوس به دې په فرانسوي خبرو کې دا اصطلاح هم وپېژندله.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "اوس",
+        "startMs": 4,
+        "endMs": 204
+      },
+      {
+        "text": "به",
+        "startMs": 364,
+        "endMs": 444
+      },
+      {
+        "text": "دې",
+        "startMs": 484,
+        "endMs": 604
+      },
+      {
+        "text": "په",
+        "startMs": 644,
+        "endMs": 724
+      },
+      {
+        "text": "فرانسوي",
+        "startMs": 764,
+        "endMs": 1244
+      },
+      {
+        "text": "خبرو",
+        "startMs": 1404,
+        "endMs": 1604
+      },
+      {
+        "text": "کې",
+        "startMs": 1644,
+        "endMs": 1804
+      },
+      {
+        "text": "دا",
+        "startMs": 2044,
+        "endMs": 2204
+      },
+      {
+        "text": "اصطلاح",
+        "startMs": 2284,
+        "endMs": 2684
+      },
+      {
+        "text": "هم",
+        "startMs": 2764,
+        "endMs": 2924
+      },
+      {
+        "text": "وپېژندله.",
+        "startMs": 3004,
+        "endMs": 3829
+      }
+    ],
+    "frames": 236
+  },
+  {
+    "chapter": 10,
+    "line": 0,
+    "frame": 15186,
+    "text": "اوس تصور وکړه چې دوه ملګري سره خبرې کوي.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "اوس",
+        "startMs": 0,
+        "endMs": 156
+      },
+      {
+        "text": "تصور",
+        "startMs": 236,
+        "endMs": 636
+      },
+      {
+        "text": "وکړه",
+        "startMs": 716,
+        "endMs": 1036
+      },
+      {
+        "text": "چې",
+        "startMs": 1076,
+        "endMs": 1196
+      },
+      {
+        "text": "دوه",
+        "startMs": 1356,
+        "endMs": 1596
+      },
+      {
+        "text": "ملګري",
+        "startMs": 1676,
+        "endMs": 1916
+      },
+      {
+        "text": "سره",
+        "startMs": 1996,
+        "endMs": 2196
+      },
+      {
+        "text": "خبرې",
+        "startMs": 2236,
+        "endMs": 2556
+      },
+      {
+        "text": "کوي.",
+        "startMs": 2636,
+        "endMs": 3397
+      }
+    ],
+    "frames": 206
+  },
+  {
+    "chapter": 10,
+    "line": 1,
+    "frame": 15392,
+    "text": "«Wesh, ça va ?»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Wesh,",
+        "startMs": 17,
+        "endMs": 364
+      },
+      {
+        "text": "ça",
+        "startMs": 444,
+        "endMs": 524
+      },
+      {
+        "text": "va ?",
+        "startMs": 604,
+        "endMs": 1145
+      }
+    ],
+    "frames": 70
+  },
+  {
+    "chapter": 10,
+    "line": 2,
+    "frame": 15462,
+    "text": "«Ouais, mais j'ai le seum !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Ouais,",
+        "startMs": 38,
+        "endMs": 518
+      },
+      {
+        "text": "mais",
+        "startMs": 558,
+        "endMs": 678
+      },
+      {
+        "text": "j'ai",
+        "startMs": 705,
+        "endMs": 758
+      },
+      {
+        "text": "le",
+        "startMs": 838,
+        "endMs": 918
+      },
+      {
+        "text": "seum !",
+        "startMs": 998,
+        "endMs": 1727
+      }
+    ],
+    "frames": 108
+  },
+  {
+    "chapter": 10,
+    "line": 3,
+    "frame": 15570,
+    "text": "«Pourquoi ?»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Pourquoi ?",
+        "startMs": 71,
+        "endMs": 660
+      }
+    ],
+    "frames": 42
+  },
+  {
+    "chapter": 10,
+    "line": 4,
+    "frame": 15612,
+    "text": "«J'ai raté mon train !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "J'ai",
+        "startMs": 20,
+        "endMs": 100
+      },
+      {
+        "text": "raté",
+        "startMs": 220,
+        "endMs": 420
+      },
+      {
+        "text": "mon",
+        "startMs": 500,
+        "endMs": 580
+      },
+      {
+        "text": "train !",
+        "startMs": 700,
+        "endMs": 1201
+      }
+    ],
+    "frames": 74
+  },
+  {
+    "chapter": 10,
+    "line": 5,
+    "frame": 15686,
+    "text": "«Ah ouais, c'est une dinguerie !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Ah",
+        "startMs": 27,
+        "endMs": 187
+      },
+      {
+        "text": "ouais,",
+        "startMs": 267,
+        "endMs": 667
+      },
+      {
+        "text": "c'est",
+        "startMs": 707,
+        "endMs": 827
+      },
+      {
+        "text": "une",
+        "startMs": 947,
+        "endMs": 1067
+      },
+      {
+        "text": "dinguerie !",
+        "startMs": 1187,
+        "endMs": 2095
+      }
+    ],
+    "frames": 128
+  },
+  {
+    "chapter": 10,
+    "line": 6,
+    "frame": 15814,
+    "text": "لیدې؟ خبره ډېره اسانه وه!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "لیدې؟",
+        "startMs": 15,
+        "endMs": 696
+      },
+      {
+        "text": "خبره",
+        "startMs": 856,
+        "endMs": 1136
+      },
+      {
+        "text": "ډېره",
+        "startMs": 1256,
+        "endMs": 1496
+      },
+      {
+        "text": "اسانه",
+        "startMs": 1616,
+        "endMs": 1936
+      },
+      {
+        "text": "وه!",
+        "startMs": 1976,
+        "endMs": 2497
+      }
+    ],
+    "frames": 152
+  },
+  {
+    "chapter": 10,
+    "line": 7,
+    "frame": 15966,
+    "text": "لومړي ملګري وویل: څه حال دی؟",
+    "hold": 0,
+    "words": [
+      {
+        "text": "لومړي",
+        "startMs": 43,
+        "endMs": 323
+      },
+      {
+        "text": "ملګري",
+        "startMs": 363,
+        "endMs": 683
+      },
+      {
+        "text": "وویل:",
+        "startMs": 763,
+        "endMs": 1367
+      },
+      {
+        "text": "څه",
+        "startMs": 1447,
+        "endMs": 1607
+      },
+      {
+        "text": "حال",
+        "startMs": 1687,
+        "endMs": 1767
+      },
+      {
+        "text": "دی؟",
+        "startMs": 1807,
+        "endMs": 2368
+      }
+    ],
+    "frames": 144
+  },
+  {
+    "chapter": 10,
+    "line": 8,
+    "frame": 16110,
+    "text": "دویم وویل: ښه یم، خو ډېر خپه یم.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "دویم",
+        "startMs": 48,
+        "endMs": 288
+      },
+      {
+        "text": "وویل:",
+        "startMs": 368,
+        "endMs": 969
+      },
+      {
+        "text": "ښه",
+        "startMs": 1049,
+        "endMs": 1209
+      },
+      {
+        "text": "یم،",
+        "startMs": 1249,
+        "endMs": 1689
+      },
+      {
+        "text": "خو",
+        "startMs": 1769,
+        "endMs": 1969
+      },
+      {
+        "text": "ډېر",
+        "startMs": 2089,
+        "endMs": 2329
+      },
+      {
+        "text": "خپه",
+        "startMs": 2409,
+        "endMs": 2569
+      },
+      {
+        "text": "یم.",
+        "startMs": 2609,
+        "endMs": 3170
+      }
+    ],
+    "frames": 192
+  },
+  {
+    "chapter": 10,
+    "line": 9,
+    "frame": 16302,
+    "text": "لومړي ترې پوښتنه وکړه: ولې؟",
+    "hold": 0,
+    "words": [
+      {
+        "text": "لومړي",
+        "startMs": 50,
+        "endMs": 330
+      },
+      {
+        "text": "ترې",
+        "startMs": 370,
+        "endMs": 530
+      },
+      {
+        "text": "پوښتنه",
+        "startMs": 570,
+        "endMs": 930
+      },
+      {
+        "text": "وکړه:",
+        "startMs": 1010,
+        "endMs": 1611
+      },
+      {
+        "text": "ولې؟",
+        "startMs": 1691,
+        "endMs": 2372
+      }
+    ],
+    "frames": 144
+  },
+  {
+    "chapter": 10,
+    "line": 10,
+    "frame": 16446,
+    "text": "هغه وویل: له اورګاډي پاتې شوم!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "هغه",
+        "startMs": 52,
+        "endMs": 212
+      },
+      {
+        "text": "وویل:",
+        "startMs": 292,
+        "endMs": 892
+      },
+      {
+        "text": "له",
+        "startMs": 972,
+        "endMs": 1132
+      },
+      {
+        "text": "اورګاډي",
+        "startMs": 1252,
+        "endMs": 1692
+      },
+      {
+        "text": "پاتې",
+        "startMs": 1732,
+        "endMs": 2012
+      },
+      {
+        "text": "شوم!",
+        "startMs": 2052,
+        "endMs": 2693
+      }
+    ],
+    "frames": 164
+  },
+  {
+    "chapter": 10,
+    "line": 11,
+    "frame": 16610,
+    "text": "او ملګري یې وویل: دا خو عجیبه خبره ده!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "او",
+        "startMs": 40,
+        "endMs": 120
+      },
+      {
+        "text": "ملګري",
+        "startMs": 240,
+        "endMs": 520
+      },
+      {
+        "text": "یې",
+        "startMs": 560,
+        "endMs": 640
+      },
+      {
+        "text": "وویل:",
+        "startMs": 680,
+        "endMs": 1286
+      },
+      {
+        "text": "دا",
+        "startMs": 1366,
+        "endMs": 1526
+      },
+      {
+        "text": "خو",
+        "startMs": 1606,
+        "endMs": 1726
+      },
+      {
+        "text": "عجیبه",
+        "startMs": 1766,
+        "endMs": 2246
+      },
+      {
+        "text": "خبره",
+        "startMs": 2366,
+        "endMs": 2566
+      },
+      {
+        "text": "ده!",
+        "startMs": 2646,
+        "endMs": 3167
+      }
+    ],
+    "frames": 192
+  },
+  {
+    "chapter": 10,
+    "line": 12,
+    "frame": 16802,
+    "text": "کله چې دا کلمې زده کړې، داسې خبرې به درته ډېرې اسانه شي.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "کله",
+        "startMs": 7,
+        "endMs": 207
+      },
+      {
+        "text": "چې",
+        "startMs": 247,
+        "endMs": 367
+      },
+      {
+        "text": "دا",
+        "startMs": 447,
+        "endMs": 607
+      },
+      {
+        "text": "کلمې",
+        "startMs": 647,
+        "endMs": 927
+      },
+      {
+        "text": "زده",
+        "startMs": 967,
+        "endMs": 1167
+      },
+      {
+        "text": "کړې،",
+        "startMs": 1247,
+        "endMs": 1714
+      },
+      {
+        "text": "داسې",
+        "startMs": 1794,
+        "endMs": 2114
+      },
+      {
+        "text": "خبرې",
+        "startMs": 2234,
+        "endMs": 2434
+      },
+      {
+        "text": "به",
+        "startMs": 2474,
+        "endMs": 2514
+      },
+      {
+        "text": "درته",
+        "startMs": 2634,
+        "endMs": 2834
+      },
+      {
+        "text": "ډېرې",
+        "startMs": 3074,
+        "endMs": 3354
+      },
+      {
+        "text": "اسانه",
+        "startMs": 3394,
+        "endMs": 3754
+      },
+      {
+        "text": "شي.",
+        "startMs": 3794,
+        "endMs": 4120
+      }
+    ],
+    "frames": 254
+  },
+  {
+    "chapter": 11,
+    "line": 0,
+    "frame": 17056,
+    "text": "اوس وګورو چې څه دې زده کړل!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "اوس",
+        "startMs": 0,
+        "endMs": 227
+      },
+      {
+        "text": "وګورو",
+        "startMs": 307,
+        "endMs": 707
+      },
+      {
+        "text": "چې",
+        "startMs": 747,
+        "endMs": 867
+      },
+      {
+        "text": "څه",
+        "startMs": 1027,
+        "endMs": 1147
+      },
+      {
+        "text": "دې",
+        "startMs": 1187,
+        "endMs": 1267
+      },
+      {
+        "text": "زده",
+        "startMs": 1347,
+        "endMs": 1507
+      },
+      {
+        "text": "کړل!",
+        "startMs": 1547,
+        "endMs": 1907
+      }
+    ],
+    "frames": 144
+  },
+  {
+    "chapter": 11,
+    "line": 1,
+    "frame": 17200,
+    "text": "لومړۍ پوښتنه:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "لومړۍ",
+        "startMs": 67,
+        "endMs": 427
+      },
+      {
+        "text": "پوښتنه:",
+        "startMs": 467,
+        "endMs": 947
+      }
+    ],
+    "frames": 86
+  },
+  {
+    "chapter": 11,
+    "line": 2,
+    "frame": 17286,
+    "text": "«J'ai le seum !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "J'ai",
+        "startMs": 73,
+        "endMs": 233
+      },
+      {
+        "text": "le",
+        "startMs": 313,
+        "endMs": 393
+      },
+      {
+        "text": "seum !",
+        "startMs": 553,
+        "endMs": 1033
+      }
+    ],
+    "frames": 82
+  },
+  {
+    "chapter": 11,
+    "line": 3,
+    "frame": 17368,
+    "text": "دا څه معنا لري؟",
+    "hold": 3,
+    "words": [
+      {
+        "text": "دا",
+        "startMs": 67,
+        "endMs": 227
+      },
+      {
+        "text": "څه",
+        "startMs": 267,
+        "endMs": 387
+      },
+      {
+        "text": "معنا",
+        "startMs": 467,
+        "endMs": 627
+      },
+      {
+        "text": "لري؟",
+        "startMs": 707,
+        "endMs": 1027
+      }
+    ],
+    "frames": 254
+  },
+  {
+    "chapter": 11,
+    "line": 4,
+    "frame": 17622,
+    "text": "ځواب: زه خپه یا ناهیلی یم!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "ځواب:",
+        "startMs": 193,
+        "endMs": 833
+      },
+      {
+        "text": "زه",
+        "startMs": 1073,
+        "endMs": 1233
+      },
+      {
+        "text": "خپه",
+        "startMs": 1313,
+        "endMs": 1633
+      },
+      {
+        "text": "یا",
+        "startMs": 1713,
+        "endMs": 1873
+      },
+      {
+        "text": "ناهیلی",
+        "startMs": 1953,
+        "endMs": 2433
+      },
+      {
+        "text": "یم!",
+        "startMs": 2473,
+        "endMs": 2673
+      }
+    ],
+    "frames": 190
+  },
+  {
+    "chapter": 11,
+    "line": 5,
+    "frame": 17812,
+    "text": "دویمه پوښتنه:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "دویمه",
+        "startMs": 67,
+        "endMs": 387
+      },
+      {
+        "text": "پوښتنه:",
+        "startMs": 427,
+        "endMs": 1067
+      }
+    ],
+    "frames": 78
+  },
+  {
+    "chapter": 11,
+    "line": 6,
+    "frame": 17890,
+    "text": "«C'est carré !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "C'est",
+        "startMs": 47,
+        "endMs": 207
+      },
+      {
+        "text": "carré !",
+        "startMs": 247,
+        "endMs": 687
+      }
+    ],
+    "frames": 62
+  },
+  {
+    "chapter": 11,
+    "line": 7,
+    "frame": 17952,
+    "text": "دا څه معنا لري؟",
+    "hold": 3,
+    "words": [
+      {
+        "text": "دا",
+        "startMs": 53,
+        "endMs": 213
+      },
+      {
+        "text": "څه",
+        "startMs": 253,
+        "endMs": 373
+      },
+      {
+        "text": "معنا",
+        "startMs": 453,
+        "endMs": 613
+      },
+      {
+        "text": "لري؟",
+        "startMs": 693,
+        "endMs": 1173
+      }
+    ],
+    "frames": 258
+  },
+  {
+    "chapter": 11,
+    "line": 8,
+    "frame": 18210,
+    "text": "ځواب: خبره پخه ده، هر څه سم دي!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "ځواب:",
+        "startMs": 113,
+        "endMs": 753
+      },
+      {
+        "text": "خبره",
+        "startMs": 993,
+        "endMs": 1393
+      },
+      {
+        "text": "پخه",
+        "startMs": 1473,
+        "endMs": 1793
+      },
+      {
+        "text": "ده،",
+        "startMs": 1913,
+        "endMs": 2153
+      },
+      {
+        "text": "هر",
+        "startMs": 2273,
+        "endMs": 2433
+      },
+      {
+        "text": "څه",
+        "startMs": 2513,
+        "endMs": 2633
+      },
+      {
+        "text": "سم",
+        "startMs": 2673,
+        "endMs": 2833
+      },
+      {
+        "text": "دي!",
+        "startMs": 2913,
+        "endMs": 3313
+      }
+    ],
+    "frames": 210
+  },
+  {
+    "chapter": 11,
+    "line": 9,
+    "frame": 18420,
+    "text": "او درېیمه پوښتنه:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "او",
+        "startMs": 53,
+        "endMs": 293
+      },
+      {
+        "text": "درېیمه",
+        "startMs": 373,
+        "endMs": 773
+      },
+      {
+        "text": "پوښتنه:",
+        "startMs": 813,
+        "endMs": 1253
+      }
+    ],
+    "frames": 102
+  },
+  {
+    "chapter": 11,
+    "line": 10,
+    "frame": 18522,
+    "text": "«Askip, il a le seum !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Askip,",
+        "startMs": 73,
+        "endMs": 593
+      },
+      {
+        "text": "il",
+        "startMs": 673,
+        "endMs": 833
+      },
+      {
+        "text": "a",
+        "startMs": 873,
+        "endMs": 913
+      },
+      {
+        "text": "le",
+        "startMs": 993,
+        "endMs": 1073
+      },
+      {
+        "text": "seum !",
+        "startMs": 1233,
+        "endMs": 1633
+      }
+    ],
+    "frames": 118
+  },
+  {
+    "chapter": 11,
+    "line": 11,
+    "frame": 18640,
+    "text": "دا څه معنا لري؟",
+    "hold": 4,
+    "words": [
+      {
+        "text": "دا",
+        "startMs": 67,
+        "endMs": 227
+      },
+      {
+        "text": "څه",
+        "startMs": 267,
+        "endMs": 347
+      },
+      {
+        "text": "معنا",
+        "startMs": 387,
+        "endMs": 627
+      },
+      {
+        "text": "لري؟",
+        "startMs": 707,
+        "endMs": 947
+      }
+    ],
+    "frames": 308
+  },
+  {
+    "chapter": 11,
+    "line": 12,
+    "frame": 18948,
+    "text": "ځواب: وایي چې هغه خپه یا ناهیلی دی!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "ځواب:",
+        "startMs": 213,
+        "endMs": 813
+      },
+      {
+        "text": "وایي",
+        "startMs": 1013,
+        "endMs": 1293
+      },
+      {
+        "text": "چې",
+        "startMs": 1333,
+        "endMs": 1413
+      },
+      {
+        "text": "هغه",
+        "startMs": 1493,
+        "endMs": 1733
+      },
+      {
+        "text": "خپه",
+        "startMs": 1813,
+        "endMs": 2133
+      },
+      {
+        "text": "یا",
+        "startMs": 2173,
+        "endMs": 2293
+      },
+      {
+        "text": "ناهیلی",
+        "startMs": 2453,
+        "endMs": 2933
+      },
+      {
+        "text": "دی!",
+        "startMs": 2973,
+        "endMs": 3173
+      }
+    ],
+    "frames": 206
+  },
+  {
+    "chapter": 11,
+    "line": 13,
+    "frame": 19154,
+    "text": "آفرین!",
+    "hold": 0,
+    "words": [
+      {
+        "text": "آفرین!",
+        "startMs": 60,
+        "endMs": 882
+      }
+    ],
+    "frames": 58
+  },
+  {
+    "chapter": 12,
+    "line": 0,
+    "frame": 19212,
+    "text": "اوس د ویډیو د شروع جمله بیا واوره:",
+    "hold": 0,
+    "words": [
+      {
+        "text": "اوس",
+        "startMs": 16,
+        "endMs": 256
+      },
+      {
+        "text": "د",
+        "startMs": 296,
+        "endMs": 336
+      },
+      {
+        "text": "ویډیو",
+        "startMs": 376,
+        "endMs": 656
+      },
+      {
+        "text": "د",
+        "startMs": 696,
+        "endMs": 736
+      },
+      {
+        "text": "شروع",
+        "startMs": 816,
+        "endMs": 1136
+      },
+      {
+        "text": "جمله",
+        "startMs": 1376,
+        "endMs": 1696
+      },
+      {
+        "text": "بیا",
+        "startMs": 1736,
+        "endMs": 1856
+      },
+      {
+        "text": "واوره:",
+        "startMs": 1936,
+        "endMs": 2536
+      }
+    ],
+    "frames": 168
+  },
+  {
+    "chapter": 12,
+    "line": 1,
+    "frame": 19380,
+    "text": "«Wesh ! Askip, il a le seum ! C'est une dinguerie !»",
+    "hold": 0,
+    "words": [
+      {
+        "text": "Wesh !",
+        "startMs": 57,
+        "endMs": 766
+      },
+      {
+        "text": "Askip,",
+        "startMs": 846,
+        "endMs": 1246
+      },
+      {
+        "text": "il",
+        "startMs": 1326,
+        "endMs": 1406
+      },
+      {
+        "text": "a",
+        "startMs": 1446,
+        "endMs": 1486
+      },
+      {
+        "text": "le",
+        "startMs": 1566,
+        "endMs": 1646
+      },
+      {
+        "text": "seum !",
+        "startMs": 1886,
+        "endMs": 2610
+      },
+      {
+        "text": "C'est",
+        "startMs": 2636,
+        "endMs": 2823
+      },
+      {
+        "text": "une",
+        "startMs": 2943,
+        "endMs": 3063
+      },
+      {
+        "text": "dinguerie !",
+        "startMs": 3143,
+        "endMs": 4164
+      }
+    ],
+    "frames": 252
+  },
+  {
+    "chapter": 12,
+    "line": 2,
+    "frame": 19632,
+    "text": "اوس خو پرې پوه شوې، سمه ده؟",
+    "hold": 0,
+    "words": [
+      {
+        "text": "اوس",
+        "startMs": 4,
+        "endMs": 184
+      },
+      {
+        "text": "خو",
+        "startMs": 224,
+        "endMs": 304
+      },
+      {
+        "text": "پرې",
+        "startMs": 344,
+        "endMs": 504
+      },
+      {
+        "text": "پوه",
+        "startMs": 544,
+        "endMs": 664
+      },
+      {
+        "text": "شوې،",
+        "startMs": 784,
+        "endMs": 1211
+      },
+      {
+        "text": "سمه",
+        "startMs": 1291,
+        "endMs": 1531
+      },
+      {
+        "text": "ده؟",
+        "startMs": 1611,
+        "endMs": 2211
+      }
+    ],
+    "frames": 134
+  },
+  {
+    "chapter": 12,
+    "line": 3,
+    "frame": 19766,
+    "text": "که غواړې د کتابونو تر څنګ د فرانسویانو اصلي خبرې هم زده کړې، PARO فالو کړه.",
+    "hold": 0,
+    "words": [
+      {
+        "text": "که",
+        "startMs": 18,
+        "endMs": 138
+      },
+      {
+        "text": "غواړې",
+        "startMs": 178,
+        "endMs": 458
+      },
+      {
+        "text": "د",
+        "startMs": 538,
+        "endMs": 618
+      },
+      {
+        "text": "کتابونو",
+        "startMs": 658,
+        "endMs": 1098
+      },
+      {
+        "text": "تر",
+        "startMs": 1178,
+        "endMs": 1258
+      },
+      {
+        "text": "څنګ",
+        "startMs": 1338,
+        "endMs": 1738
+      },
+      {
+        "text": "د",
+        "startMs": 1818,
+        "endMs": 1898
+      },
+      {
+        "text": "فرانسویانو",
+        "startMs": 1978,
+        "endMs": 2618
+      },
+      {
+        "text": "اصلي",
+        "startMs": 2738,
+        "endMs": 3018
+      },
+      {
+        "text": "خبرې",
+        "startMs": 3178,
+        "endMs": 3418
+      },
+      {
+        "text": "هم",
+        "startMs": 3498,
+        "endMs": 3578
+      },
+      {
+        "text": "زده",
+        "startMs": 3658,
+        "endMs": 3898
+      },
+      {
+        "text": "کړې،",
+        "startMs": 3938,
+        "endMs": 4499
+      },
+      {
+        "text": "PARO",
+        "startMs": 4619,
+        "endMs": 4819
+      },
+      {
+        "text": "فالو",
+        "startMs": 4899,
+        "endMs": 5139
+      },
+      {
+        "text": "کړه.",
+        "startMs": 5219,
+        "endMs": 5820
+      }
+    ],
+    "frames": 352
+  },
+  {
+    "chapter": 12,
+    "line": 4,
+    "frame": 20118,
+    "text": "او په کمنټ کې ولیکه: له دې اتو کلمو کومه یوه دې مخکې اورېدلې وه؟",
+    "hold": 0,
+    "words": [
+      {
+        "text": "او",
+        "startMs": 33,
+        "endMs": 113
+      },
+      {
+        "text": "په",
+        "startMs": 153,
+        "endMs": 273
+      },
+      {
+        "text": "کمنټ",
+        "startMs": 313,
+        "endMs": 593
+      },
+      {
+        "text": "کې",
+        "startMs": 633,
+        "endMs": 726
+      },
+      {
+        "text": "ولیکه:",
+        "startMs": 780,
+        "endMs": 1349
+      },
+      {
+        "text": "له",
+        "startMs": 1594,
+        "endMs": 1754
+      },
+      {
+        "text": "دې",
+        "startMs": 1794,
+        "endMs": 1914
+      },
+      {
+        "text": "اتو",
+        "startMs": 2034,
+        "endMs": 2234
+      },
+      {
+        "text": "کلمو",
+        "startMs": 2274,
+        "endMs": 2634
+      },
+      {
+        "text": "کومه",
+        "startMs": 2714,
+        "endMs": 3007
+      },
+      {
+        "text": "یوه",
+        "startMs": 3061,
+        "endMs": 3194
+      },
+      {
+        "text": "دې",
+        "startMs": 3234,
+        "endMs": 3354
+      },
+      {
+        "text": "مخکې",
+        "startMs": 3474,
+        "endMs": 3674
+      },
+      {
+        "text": "اورېدلې",
+        "startMs": 3794,
+        "endMs": 4234
+      },
+      {
+        "text": "وه؟",
+        "startMs": 4314,
+        "endMs": 4700
+      }
+    ],
+    "frames": 282
+  }
+]
